@@ -1,266 +1,5 @@
 [
   {
-    "id": "dp-1p0ak1v",
-    "title": "OBSCURA: Satellite AI Research Challenge",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://obscura.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-11-18",
-    "eventDate": "Nov 18 - 30, 2026",
-    "prize": "$50",
-    "techTags": [
-      "education",
-      "machine-learning-ai",
-      "social-good"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1p0ak1v"
-  },
-  {
-    "id": "dp-1uhmb7e",
-    "title": "Bath Game Jam 2026",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://jam26.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-11-23",
-    "eventDate": "Nov 23 - 30, 2026",
-    "prize": "£0",
-    "techTags": [
-      "beginner-friendly",
-      "design",
-      "gaming"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1uhmb7e"
-  },
-  {
-    "id": "dp-19kgugw",
-    "title": "KickStart 2026",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://kickstart-2026.devpost.com/",
-    "source": "Devpost",
-    "isOnline": false,
-    "city": "UBC Sauder (Demo Day)",
-    "registrationDeadline": "2026-11-26",
-    "eventDate": "Nov 26 - 30, 2026",
-    "prize": "$CAD 1,500",
-    "techTags": [
-      "beginner-friendly",
-      "enterprise",
-      "open-ended"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-19kgugw"
-  },
-  {
-    "id": "dp-cc5b66",
-    "title": "Creators AI Winter Challenge ",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://creators-ai-winter-challenge.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-11-19",
-    "eventDate": "Nov 19 - 30, 2026",
-    "prize": "$0",
-    "techTags": [
-      "enterprise",
-      "fintech",
-      "productivity"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-cc5b66"
-  },
-  {
-    "id": "dp-6pfqi9",
-    "title": "National Hackathon 2026: AWS Student Builder Group COMSATS Sahiwal × ILC×Devsinc",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://aws-sbg-cui-sahiwal-hack-2026.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-11-26",
-    "eventDate": "Nov 26 - 30, 2026",
-    "prize": "$0",
-    "techTags": [
-      "machine-learning-ai",
-      "open-ended",
-      "productivity"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-6pfqi9"
-  },
-  {
-    "id": "dp-1x5ocud",
-    "title": "#BuildHybridAI 2026",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://firebasehybridaihackathon.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-11-11",
-    "eventDate": "Nov 11 - 30, 2026",
-    "prize": "$30,000",
-    "techTags": [
-      "machine-learning-ai",
-      "mobile",
-      "web"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1x5ocud"
-  },
-  {
-    "id": "dp-185jxq4",
-    "title": "Code For DFW",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://code-for-dfw.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-11-30",
-    "eventDate": "Oct 20 - Nov 30, 2026",
-    "prize": "$0",
-    "techTags": [
-      "open-ended",
-      "social-good",
-      "beginner-friendly"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-185jxq4"
-  },
-  {
-    "id": "dp-ge98e2",
-    "title": "IdeaLab Hacks",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://idealab-hacks.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-11-04",
-    "eventDate": "Nov 04 - 30, 2026",
-    "prize": "$0",
-    "techTags": [
-      "beginner-friendly",
-      "design",
-      "open-ended"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-ge98e2"
-  },
-  {
-    "id": "dp-cg0bbh",
-    "title": "Acodemic X KeebsforWater Global SDG Hackathon",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://hackathon-draft-32215.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-11-23",
-    "eventDate": "Nov 23 - 30, 2026",
-    "prize": "$35",
-    "techTags": [
-      "beginner-friendly",
-      "education",
-      "social-good"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-cg0bbh"
-  },
-  {
-    "id": "dp-vkq01e",
-    "title": "305 Veterans Hackathon Edition November 2026 — 305Hackathons.vercel.app",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://305veteransnov2026.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-11-01",
-    "eventDate": "Nov 01 - 30, 2026",
-    "prize": "$0",
-    "techTags": [
-      "beginner-friendly",
-      "cybersecurity",
-      "education"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-vkq01e"
-  },
-  {
-    "id": "dp-1reye5c",
-    "title": "Westside Build Challenge",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://whs-build.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-01",
-    "eventDate": "Nov 24 - Dec 01, 2026",
-    "prize": "$0",
-    "techTags": [
-      "beginner-friendly",
-      "low-no-code",
-      "education"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1reye5c"
-  },
-  {
-    "id": "dp-lmrynb",
-    "title": "Agents that act. Systems that answer.",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://accountable-agents.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-01",
-    "eventDate": "Nov 28 - Dec 01, 2026",
-    "prize": "$0",
-    "techTags": [
-      "education",
-      "machine-learning-ai",
-      "open-ended"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-lmrynb"
-  },
-  {
-    "id": "dp-1iisjfx",
-    "title": "DIU Dev Meetup 2026",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://diu-devthon.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-01",
-    "eventDate": "Nov 22 - Dec 01, 2026",
-    "prize": "$0",
-    "techTags": [
-      "beginner-friendly",
-      "design",
-      "open-ended"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1iisjfx"
-  },
-  {
     "id": "dp-setgw3",
     "title": "thanksgiving thank you hackathon",
     "organizer": "Devpost host",
@@ -339,22 +78,44 @@
     "rawHash": "dp-1e252sy"
   },
   {
-    "id": "dp-bjlx0",
-    "title": "EAS5440 Technology Innovation & Entrepreneurship (Fall 2026)",
+    "id": "dp-1iisjfx",
+    "title": "DIU Dev Meetup 2026",
     "organizer": "Devpost host",
     "category": "hackathon",
-    "url": "https://eas5440-2630.devpost.com/",
+    "url": "https://diu-devthon.devpost.com/",
     "source": "Devpost",
     "isOnline": true,
     "registrationDeadline": "2026-12-03",
-    "eventDate": "Nov 30 - Dec 03, 2026",
+    "eventDate": "Nov 22 - Dec 03, 2026",
     "prize": "$0",
     "techTags": [
-      "education"
+      "beginner-friendly",
+      "design",
+      "open-ended"
     ],
     "status": "open",
     "confidence": "verify",
-    "rawHash": "dp-bjlx0"
+    "rawHash": "dp-1iisjfx"
+  },
+  {
+    "id": "dp-cc5b66",
+    "title": "Creators AI Winter Challenge ",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://creators-ai-winter-challenge.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-04",
+    "eventDate": "Nov 19 - Dec 04, 2026",
+    "prize": "$0",
+    "techTags": [
+      "enterprise",
+      "fintech",
+      "productivity"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-cc5b66"
   },
   {
     "id": "dp-spjfy5",
@@ -396,6 +157,26 @@
     "rawHash": "dp-p7ygnd"
   },
   {
+    "id": "dp-akzjei",
+    "title": "PIXL Project Showcase",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://pixl-project-showcase.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-04",
+    "eventDate": "Nov 30 - Dec 04, 2026",
+    "prize": "$0",
+    "techTags": [
+      "ar-vr",
+      "design",
+      "gaming"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-akzjei"
+  },
+  {
     "id": "dp-1xndfh2",
     "title": "AI for Medicine: A Global Student Hackathon on the Future of Care",
     "organizer": "Devpost host",
@@ -414,26 +195,6 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-1xndfh2"
-  },
-  {
-    "id": "dp-46surp",
-    "title": "STEM2Connect AI Hackathon",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://stem2connect-online-hackathon.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-04",
-    "eventDate": "Oct 17 - Dec 04, 2026",
-    "prize": "$0",
-    "techTags": [
-      "beginner-friendly",
-      "education",
-      "web"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-46surp"
   },
   {
     "id": "dp-pjk69a",
@@ -473,6 +234,26 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-e6cxye"
+  },
+  {
+    "id": "dp-ldmv8a",
+    "title": "Zyrelyx Global AI Hackathon",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-01",
+    "eventDate": "Dec 01 - 07, 2026",
+    "prize": "$15,000",
+    "techTags": [
+      "machine-learning-ai",
+      "open-ended",
+      "web"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-ldmv8a"
   },
   {
     "id": "dp-1dq12xu",
@@ -516,23 +297,239 @@
     "rawHash": "dp-s316e6"
   },
   {
-    "id": "dp-1cbevwx",
-    "title": "SLAY HACKS",
+    "id": "dp-1k640xx",
+    "title": "Learn AR with SPECS",
     "organizer": "Devpost host",
     "category": "hackathon",
-    "url": "https://slayy-hacks.devpost.com/",
+    "url": "https://learn-specs.devpost.com/",
     "source": "Devpost",
     "isOnline": true,
     "registrationDeadline": "2026-12-07",
-    "eventDate": "Nov 07 - Dec 07, 2026",
-    "prize": "$4,500",
+    "eventDate": "Nov 10 - Dec 07, 2026",
+    "prize": "$2,500",
     "techTags": [
-      "beginner-friendly",
-      "open-ended",
+      "ar-vr",
+      "design",
       "machine-learning-ai"
     ],
     "status": "open",
     "confidence": "verify",
-    "rawHash": "dp-1cbevwx"
+    "rawHash": "dp-1k640xx"
+  },
+  {
+    "id": "dp-6x23in",
+    "title": "Reddit’s Game of the Day Hackathon",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://redditgameofday2026.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-08",
+    "eventDate": "Nov 11 - Dec 08, 2026",
+    "prize": "$35,000",
+    "techTags": [
+      "beginner-friendly",
+      "gaming"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-6x23in"
+  },
+  {
+    "id": "dp-5nowbe",
+    "title": "Build Your First AI App",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://build-your-first-ai-app.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-09",
+    "eventDate": "Oct 27 - Dec 09, 2026",
+    "prize": "$0",
+    "techTags": [
+      "education",
+      "machine-learning-ai",
+      "web"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-5nowbe"
+  },
+  {
+    "id": "dp-2uimqp",
+    "title": "SafeSpace Hacks - Judges Needed",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://safespace-hacks.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-09",
+    "eventDate": "Oct 17 - Dec 09, 2026",
+    "prize": "$280",
+    "techTags": [
+      "beginner-friendly",
+      "cybersecurity",
+      "social-good"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-2uimqp"
+  },
+  {
+    "id": "dp-8z7nbu",
+    "title": "Taskforge",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://taskforge.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-10",
+    "eventDate": "Oct 17 - Dec 10, 2026",
+    "prize": "$0",
+    "techTags": [
+      "beginner-friendly",
+      "quantum"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-8z7nbu"
+  },
+  {
+    "id": "dp-uyiw4g",
+    "title": "Peninsula Innovation Hackathon",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://peninsula-innovation-hackathon.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-10",
+    "eventDate": "Nov 10 - Dec 10, 2026",
+    "prize": "$0",
+    "techTags": [
+      "beginner-friendly",
+      "open-ended"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-uyiw4g"
+  },
+  {
+    "id": "dp-15jcyyi",
+    "title": "Green Shift Hacks",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://green-shift-hacks.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-10",
+    "eventDate": "Oct 18 - Dec 10, 2026",
+    "prize": "$125",
+    "techTags": [
+      "beginner-friendly",
+      "social-good"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-15jcyyi"
+  },
+  {
+    "id": "dp-cmv4ns",
+    "title": "AI OpenBuild",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://ai-openbuild.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-10",
+    "eventDate": "Nov 05 - Dec 10, 2026",
+    "prize": "$150",
+    "techTags": [
+      "beginner-friendly",
+      "machine-learning-ai",
+      "open-ended"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-cmv4ns"
+  },
+  {
+    "id": "dp-kmtn9h",
+    "title": "AWS MSP AI Hackathon",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://aws-agentic-msp.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-11",
+    "eventDate": "Nov 02 - Dec 11, 2026",
+    "prize": "$64,000",
+    "techTags": [
+      "machine-learning-ai",
+      "productivity",
+      "web"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-kmtn9h"
+  },
+  {
+    "id": "dp-1akg0kl",
+    "title": "Relate by Neo4j Hackathon",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://relate.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-11",
+    "eventDate": "Nov 11 - Dec 11, 2026",
+    "prize": "$0",
+    "techTags": [
+      "databases",
+      "machine-learning-ai",
+      "productivity"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1akg0kl"
+  },
+  {
+    "id": "dp-1g539rg",
+    "title": "InnovateHER Hackathon: Girls Who Code",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://hackathon-girls-who-code.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-13",
+    "eventDate": "Nov 10 - Dec 13, 2026",
+    "prize": "$0",
+    "techTags": [
+      "beginner-friendly",
+      "open-ended",
+      "social-good"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1g539rg"
+  },
+  {
+    "id": "dp-qrjs62",
+    "title": "QNX Global Hackathon",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://qnx.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-15",
+    "eventDate": "Nov 02 - Dec 15, 2026",
+    "prize": "$50,000",
+    "techTags": [
+      "iot",
+      "machine-learning-ai",
+      "open-ended"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-qrjs62"
   }
 ]

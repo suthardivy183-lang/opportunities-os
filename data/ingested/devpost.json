@@ -1,65 +1,5 @@
 [
   {
-    "id": "dp-setgw3",
-    "title": "thanksgiving thank you hackathon",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://thanksgiving-hackathon.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-01",
-    "eventDate": "Nov 27 - Dec 01, 2026",
-    "prize": "$0",
-    "techTags": [
-      "low-no-code",
-      "social-good",
-      "web"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-setgw3"
-  },
-  {
-    "id": "dp-17ry04q",
-    "title": "Code for Change",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://code-for-change-global.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-01",
-    "eventDate": "Nov 05 - Dec 01, 2026",
-    "prize": "$200",
-    "techTags": [
-      "beginner-friendly",
-      "open-ended",
-      "social-good"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-17ry04q"
-  },
-  {
-    "id": "dp-17xczow",
-    "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://ml-build-challenge-4.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-02",
-    "eventDate": "Nov 01 - Dec 02, 2026",
-    "prize": "$0",
-    "techTags": [
-      "beginner-friendly",
-      "machine-learning-ai",
-      "social-good"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-17xczow"
-  },
-  {
     "id": "dp-1e252sy",
     "title": "Fanshawe Hacks",
     "organizer": "Devpost host",
@@ -98,6 +38,25 @@
     "rawHash": "dp-1iisjfx"
   },
   {
+    "id": "dp-spjfy5",
+    "title": "LaunchPad Hacks (580k In Prizes!)",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://launchpad-hacks.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-04",
+    "eventDate": "Oct 16 - Dec 04, 2026",
+    "prize": "$300",
+    "techTags": [
+      "beginner-friendly",
+      "open-ended"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-spjfy5"
+  },
+  {
     "id": "dp-cc5b66",
     "title": "Creators AI Winter Challenge ",
     "organizer": "Devpost host",
@@ -116,25 +75,6 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-cc5b66"
-  },
-  {
-    "id": "dp-spjfy5",
-    "title": "LaunchPad Hacks (580k In Prizes!)",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://launchpad-hacks.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-04",
-    "eventDate": "Oct 16 - Dec 04, 2026",
-    "prize": "$300",
-    "techTags": [
-      "beginner-friendly",
-      "open-ended"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-spjfy5"
   },
   {
     "id": "dp-p7ygnd",
@@ -317,6 +257,47 @@
     "rawHash": "dp-1k640xx"
   },
   {
+    "id": "dp-1a0awps",
+    "title": "Econet E-Novate Hackathon 2026",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://econet-e-novate-hackathon-2026.devpost.com/",
+    "source": "Devpost",
+    "isOnline": false,
+    "city": "Rainbow Towers, Harare",
+    "registrationDeadline": "2026-12-02",
+    "eventDate": "Dec 02 - 08, 2026",
+    "prize": "$45,000",
+    "techTags": [
+      "education",
+      "fintech",
+      "machine-learning-ai"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1a0awps"
+  },
+  {
+    "id": "dp-ja7mxa",
+    "title": "Dev Winter of Creativity",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://devwoc.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-02",
+    "eventDate": "Dec 02 - 08, 2026",
+    "prize": "$0",
+    "techTags": [
+      "enterprise",
+      "low-no-code",
+      "productivity"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-ja7mxa"
+  },
+  {
     "id": "dp-6x23in",
     "title": "Reddit’s Game of the Day Hackathon",
     "organizer": "Devpost host",
@@ -336,24 +317,24 @@
     "rawHash": "dp-6x23in"
   },
   {
-    "id": "dp-5nowbe",
-    "title": "Build Your First AI App",
+    "id": "dp-17xczow",
+    "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
     "organizer": "Devpost host",
     "category": "hackathon",
-    "url": "https://build-your-first-ai-app.devpost.com/",
+    "url": "https://ml-build-challenge-4.devpost.com/",
     "source": "Devpost",
     "isOnline": true,
     "registrationDeadline": "2026-12-09",
-    "eventDate": "Oct 27 - Dec 09, 2026",
+    "eventDate": "Nov 01 - Dec 09, 2026",
     "prize": "$0",
     "techTags": [
-      "education",
+      "beginner-friendly",
       "machine-learning-ai",
-      "web"
+      "social-good"
     ],
     "status": "open",
     "confidence": "verify",
-    "rawHash": "dp-5nowbe"
+    "rawHash": "dp-17xczow"
   },
   {
     "id": "dp-2uimqp",
@@ -376,23 +357,43 @@
     "rawHash": "dp-2uimqp"
   },
   {
-    "id": "dp-8z7nbu",
-    "title": "Taskforge",
+    "id": "dp-5nowbe",
+    "title": "Build Your First AI App",
     "organizer": "Devpost host",
     "category": "hackathon",
-    "url": "https://taskforge.devpost.com/",
+    "url": "https://build-your-first-ai-app.devpost.com/",
     "source": "Devpost",
     "isOnline": true,
-    "registrationDeadline": "2026-12-10",
-    "eventDate": "Oct 17 - Dec 10, 2026",
+    "registrationDeadline": "2026-12-09",
+    "eventDate": "Oct 27 - Dec 09, 2026",
     "prize": "$0",
     "techTags": [
-      "beginner-friendly",
-      "quantum"
+      "education",
+      "machine-learning-ai",
+      "web"
     ],
     "status": "open",
     "confidence": "verify",
-    "rawHash": "dp-8z7nbu"
+    "rawHash": "dp-5nowbe"
+  },
+  {
+    "id": "dp-15jcyyi",
+    "title": "Green Shift Hacks",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://green-shift-hacks.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-10",
+    "eventDate": "Oct 18 - Dec 10, 2026",
+    "prize": "$125",
+    "techTags": [
+      "beginner-friendly",
+      "social-good"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-15jcyyi"
   },
   {
     "id": "dp-uyiw4g",
@@ -414,23 +415,23 @@
     "rawHash": "dp-uyiw4g"
   },
   {
-    "id": "dp-15jcyyi",
-    "title": "Green Shift Hacks",
+    "id": "dp-8z7nbu",
+    "title": "Taskforge",
     "organizer": "Devpost host",
     "category": "hackathon",
-    "url": "https://green-shift-hacks.devpost.com/",
+    "url": "https://taskforge.devpost.com/",
     "source": "Devpost",
     "isOnline": true,
     "registrationDeadline": "2026-12-10",
-    "eventDate": "Oct 18 - Dec 10, 2026",
-    "prize": "$125",
+    "eventDate": "Oct 17 - Dec 10, 2026",
+    "prize": "$0",
     "techTags": [
       "beginner-friendly",
-      "social-good"
+      "quantum"
     ],
     "status": "open",
     "confidence": "verify",
-    "rawHash": "dp-15jcyyi"
+    "rawHash": "dp-8z7nbu"
   },
   {
     "id": "dp-cmv4ns",

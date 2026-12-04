@@ -7,8 +7,8 @@
     "url": "https://fanshawe-hacks.devpost.com/",
     "source": "Devpost",
     "isOnline": true,
-    "registrationDeadline": "2026-12-03",
-    "eventDate": "Nov 25 - Dec 03, 2026",
+    "registrationDeadline": "2026-12-04",
+    "eventDate": "Nov 25 - Dec 04, 2026",
     "prize": "$0",
     "techTags": [
       "machine-learning-ai"
@@ -18,43 +18,24 @@
     "rawHash": "dp-1e252sy"
   },
   {
-    "id": "dp-1iisjfx",
-    "title": "DIU Dev Meetup 2026",
+    "id": "dp-ja7mxa",
+    "title": "Dev Winter of Creativity",
     "organizer": "Devpost host",
     "category": "hackathon",
-    "url": "https://diu-devthon.devpost.com/",
+    "url": "https://devwoc.devpost.com/",
     "source": "Devpost",
     "isOnline": true,
-    "registrationDeadline": "2026-12-03",
-    "eventDate": "Nov 22 - Dec 03, 2026",
+    "registrationDeadline": "2026-12-02",
+    "eventDate": "Dec 02 - 04, 2026",
     "prize": "$0",
     "techTags": [
-      "beginner-friendly",
-      "design",
-      "open-ended"
+      "enterprise",
+      "low-no-code",
+      "productivity"
     ],
     "status": "open",
     "confidence": "verify",
-    "rawHash": "dp-1iisjfx"
-  },
-  {
-    "id": "dp-spjfy5",
-    "title": "LaunchPad Hacks (580k In Prizes!)",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://launchpad-hacks.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-04",
-    "eventDate": "Oct 16 - Dec 04, 2026",
-    "prize": "$300",
-    "techTags": [
-      "beginner-friendly",
-      "open-ended"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-spjfy5"
+    "rawHash": "dp-ja7mxa"
   },
   {
     "id": "dp-cc5b66",
@@ -95,6 +76,25 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-p7ygnd"
+  },
+  {
+    "id": "dp-spjfy5",
+    "title": "LaunchPad Hacks (580k In Prizes!)",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://launchpad-hacks.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-04",
+    "eventDate": "Oct 16 - Dec 04, 2026",
+    "prize": "$300",
+    "techTags": [
+      "beginner-friendly",
+      "open-ended"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-spjfy5"
   },
   {
     "id": "dp-akzjei",
@@ -278,26 +278,6 @@
     "rawHash": "dp-1a0awps"
   },
   {
-    "id": "dp-ja7mxa",
-    "title": "Dev Winter of Creativity",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://devwoc.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-02",
-    "eventDate": "Dec 02 - 08, 2026",
-    "prize": "$0",
-    "techTags": [
-      "enterprise",
-      "low-no-code",
-      "productivity"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-ja7mxa"
-  },
-  {
     "id": "dp-6x23in",
     "title": "Reddit’s Game of the Day Hackathon",
     "organizer": "Devpost host",
@@ -337,6 +317,26 @@
     "rawHash": "dp-17xczow"
   },
   {
+    "id": "dp-5nowbe",
+    "title": "Build Your First AI App",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://build-your-first-ai-app.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-09",
+    "eventDate": "Oct 27 - Dec 09, 2026",
+    "prize": "$0",
+    "techTags": [
+      "education",
+      "machine-learning-ai",
+      "web"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-5nowbe"
+  },
+  {
     "id": "dp-2uimqp",
     "title": "SafeSpace Hacks - Judges Needed",
     "organizer": "Devpost host",
@@ -357,24 +357,25 @@
     "rawHash": "dp-2uimqp"
   },
   {
-    "id": "dp-5nowbe",
-    "title": "Build Your First AI App",
+    "id": "dp-8u9sxy",
+    "title": "Code of Law: The Legal Tech Hackathon",
     "organizer": "Devpost host",
     "category": "hackathon",
-    "url": "https://build-your-first-ai-app.devpost.com/",
+    "url": "https://ucl-legal-tech-hackathon.devpost.com/",
     "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-09",
-    "eventDate": "Oct 27 - Dec 09, 2026",
+    "isOnline": false,
+    "city": "University College London",
+    "registrationDeadline": "2026-12-03",
+    "eventDate": "Dec 03 - 10, 2026",
     "prize": "$0",
     "techTags": [
-      "education",
+      "beginner-friendly",
       "machine-learning-ai",
-      "web"
+      "low-no-code"
     ],
     "status": "open",
     "confidence": "verify",
-    "rawHash": "dp-5nowbe"
+    "rawHash": "dp-8u9sxy"
   },
   {
     "id": "dp-15jcyyi",
@@ -396,25 +397,6 @@
     "rawHash": "dp-15jcyyi"
   },
   {
-    "id": "dp-uyiw4g",
-    "title": "Peninsula Innovation Hackathon",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://peninsula-innovation-hackathon.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-10",
-    "eventDate": "Nov 10 - Dec 10, 2026",
-    "prize": "$0",
-    "techTags": [
-      "beginner-friendly",
-      "open-ended"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-uyiw4g"
-  },
-  {
     "id": "dp-8z7nbu",
     "title": "Taskforge",
     "organizer": "Devpost host",
@@ -432,6 +414,25 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-8z7nbu"
+  },
+  {
+    "id": "dp-uyiw4g",
+    "title": "Peninsula Innovation Hackathon",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://peninsula-innovation-hackathon.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-10",
+    "eventDate": "Nov 10 - Dec 10, 2026",
+    "prize": "$0",
+    "techTags": [
+      "beginner-friendly",
+      "open-ended"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-uyiw4g"
   },
   {
     "id": "dp-cmv4ns",

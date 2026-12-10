@@ -1,141 +1,45 @@
 [
   {
-    "id": "dp-g4up9c",
-    "title": "TechArenaX Vibe Coding Challenge — Season 01",
+    "id": "dp-1pzpn6i",
+    "title": "Tether Caribe Hack 2026",
     "organizer": "Devpost host",
     "category": "hackathon",
-    "url": "https://techarenax-vcc-s01.devpost.com/",
+    "url": "https://tether-caribe-hack-2026.devpost.com/",
     "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-06",
-    "eventDate": "Dec 06 - 09, 2026",
-    "prize": "$50",
-    "techTags": [
-      "beginner-friendly"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-g4up9c"
-  },
-  {
-    "id": "dp-5nowbe",
-    "title": "Build Your First AI App",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://build-your-first-ai-app.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
+    "isOnline": false,
+    "city": "Universidad Americana, sede Cosmos",
     "registrationDeadline": "2026-12-09",
-    "eventDate": "Oct 27 - Dec 09, 2026",
-    "prize": "$0",
+    "eventDate": "Dec 09 - 10, 2026",
+    "prize": "$1,500",
     "techTags": [
-      "education",
       "machine-learning-ai",
+      "social-good",
       "web"
     ],
     "status": "open",
     "confidence": "verify",
-    "rawHash": "dp-5nowbe"
+    "rawHash": "dp-1pzpn6i"
   },
   {
-    "id": "dp-cc5b66",
-    "title": "Creators AI Winter Challenge ",
+    "id": "dp-5x65pm",
+    "title": "Mel AI Demo Day & Vice City Game Night",
     "organizer": "Devpost host",
     "category": "hackathon",
-    "url": "https://creators-ai-winter-challenge.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-09",
-    "eventDate": "Nov 19 - Dec 09, 2026",
-    "prize": "$0",
-    "techTags": [
-      "enterprise",
-      "fintech",
-      "productivity"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-cc5b66"
-  },
-  {
-    "id": "dp-2uimqp",
-    "title": "SafeSpace Hacks - Judges Needed",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://safespace-hacks.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-09",
-    "eventDate": "Oct 17 - Dec 09, 2026",
-    "prize": "$280",
-    "techTags": [
-      "beginner-friendly",
-      "cybersecurity",
-      "social-good"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-2uimqp"
-  },
-  {
-    "id": "dp-ja7mxa",
-    "title": "Dev Winter of Creativity",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://devwoc.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-02",
-    "eventDate": "Dec 02 - 09, 2026",
-    "prize": "$0",
-    "techTags": [
-      "enterprise",
-      "low-no-code",
-      "productivity"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-ja7mxa"
-  },
-  {
-    "id": "dp-8u9sxy",
-    "title": "Code of Law: The Legal Tech Hackathon",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://ucl-legal-tech-hackathon.devpost.com/",
+    "url": "https://miami-ai-hackathon.devpost.com/",
     "source": "Devpost",
     "isOnline": false,
-    "city": "University College London",
-    "registrationDeadline": "2026-12-03",
-    "eventDate": "Dec 03 - 10, 2026",
-    "prize": "$0",
-    "techTags": [
-      "beginner-friendly",
-      "machine-learning-ai",
-      "low-no-code"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-8u9sxy"
-  },
-  {
-    "id": "dp-8z7nbu",
-    "title": "Taskforge",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://taskforge.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
+    "city": "miami dade college",
     "registrationDeadline": "2026-12-10",
-    "eventDate": "Oct 17 - Dec 10, 2026",
+    "eventDate": "Dec 10, 2026",
     "prize": "$0",
     "techTags": [
       "beginner-friendly",
-      "quantum"
+      "e-commerce-retail",
+      "gaming"
     ],
     "status": "open",
     "confidence": "verify",
-    "rawHash": "dp-8z7nbu"
+    "rawHash": "dp-5x65pm"
   },
   {
     "id": "dp-uyiw4g",
@@ -157,6 +61,26 @@
     "rawHash": "dp-uyiw4g"
   },
   {
+    "id": "dp-ja7mxa",
+    "title": "Dev Winter of Creativity",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://devwoc.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-02",
+    "eventDate": "Dec 02 - 10, 2026",
+    "prize": "$0",
+    "techTags": [
+      "enterprise",
+      "low-no-code",
+      "productivity"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-ja7mxa"
+  },
+  {
     "id": "dp-15jcyyi",
     "title": "Green Shift Hacks",
     "organizer": "Devpost host",
@@ -174,6 +98,25 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-15jcyyi"
+  },
+  {
+    "id": "dp-8z7nbu",
+    "title": "Taskforge",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://taskforge.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-10",
+    "eventDate": "Oct 17 - Dec 10, 2026",
+    "prize": "$0",
+    "techTags": [
+      "beginner-friendly",
+      "quantum"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-8z7nbu"
   },
   {
     "id": "dp-cmv4ns",
@@ -233,6 +176,26 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-kmtn9h"
+  },
+  {
+    "id": "dp-cc5b66",
+    "title": "Creators AI Winter Challenge ",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://creators-ai-winter-challenge.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-11",
+    "eventDate": "Nov 19 - Dec 11, 2026",
+    "prize": "$0",
+    "techTags": [
+      "enterprise",
+      "fintech",
+      "productivity"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-cc5b66"
   },
   {
     "id": "dp-1akg0kl",
@@ -355,6 +318,26 @@
     "rawHash": "dp-1mjjdy2"
   },
   {
+    "id": "dp-17xczow",
+    "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://ml-build-challenge-4.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-16",
+    "eventDate": "Nov 01 - Dec 16, 2026",
+    "prize": "$0",
+    "techTags": [
+      "beginner-friendly",
+      "machine-learning-ai",
+      "social-good"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-17xczow"
+  },
+  {
     "id": "dp-1qajc7c",
     "title": "UGREEN Hackathon 2026 on AI NAS",
     "organizer": "Devpost host",
@@ -375,24 +358,64 @@
     "rawHash": "dp-1qajc7c"
   },
   {
-    "id": "dp-17xczow",
-    "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
+    "id": "dp-18z9drc",
+    "title": "Meltdown Hacks",
     "organizer": "Devpost host",
     "category": "hackathon",
-    "url": "https://ml-build-challenge-4.devpost.com/",
+    "url": "https://meltdown-hacks.devpost.com/",
     "source": "Devpost",
     "isOnline": true,
-    "registrationDeadline": "2026-12-16",
-    "eventDate": "Nov 01 - Dec 16, 2026",
+    "registrationDeadline": "2026-12-10",
+    "eventDate": "Dec 10 - 16, 2026",
+    "prize": "$CAD 0",
+    "techTags": [
+      "beginner-friendly",
+      "gaming",
+      "open-ended"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-18z9drc"
+  },
+  {
+    "id": "dp-1j09um2",
+    "title": "Arioron Think 2026",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://arioron-think-2026.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-10",
+    "eventDate": "Dec 10 - 17, 2026",
     "prize": "$0",
     "techTags": [
       "beginner-friendly",
-      "machine-learning-ai",
+      "education",
       "social-good"
     ],
     "status": "open",
     "confidence": "verify",
-    "rawHash": "dp-17xczow"
+    "rawHash": "dp-1j09um2"
+  },
+  {
+    "id": "dp-1iw82hu",
+    "title": "Ryze Hacks 2026",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://ryzehacks.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-10",
+    "eventDate": "Dec 10 - 18, 2026",
+    "prize": "$3,260",
+    "techTags": [
+      "education",
+      "beginner-friendly",
+      "productivity"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1iw82hu"
   },
   {
     "id": "dp-1lrleu7",
@@ -493,26 +516,6 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-rwtwas"
-  },
-  {
-    "id": "dp-16ih8tm",
-    "title": "AccessED Hacks",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://accessed-hacks.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-20",
-    "eventDate": "Oct 17 - Dec 20, 2026",
-    "prize": "$225",
-    "techTags": [
-      "beginner-friendly",
-      "education",
-      "social-good"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-16ih8tm"
   },
   {
     "id": "dp-8uyqms",

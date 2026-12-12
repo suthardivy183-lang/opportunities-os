@@ -1,65 +1,5 @@
 [
   {
-    "id": "dp-kmtn9h",
-    "title": "AWS MSP AI Hackathon",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://aws-agentic-msp.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-11",
-    "eventDate": "Nov 02 - Dec 11, 2026",
-    "prize": "$64,000",
-    "techTags": [
-      "machine-learning-ai",
-      "productivity",
-      "web"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-kmtn9h"
-  },
-  {
-    "id": "dp-opwza2",
-    "title": "AI for the next billion",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://ai-for-the-next-billion.devpost.com/",
-    "source": "Devpost",
-    "isOnline": false,
-    "city": "Topi, Pakistan",
-    "registrationDeadline": "2026-12-11",
-    "eventDate": "Dec 11, 2026",
-    "prize": "$0",
-    "techTags": [
-      "machine-learning-ai",
-      "open-ended"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-opwza2"
-  },
-  {
-    "id": "dp-1akg0kl",
-    "title": "Relate by Neo4j Hackathon",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://relate.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-11",
-    "eventDate": "Nov 11 - Dec 11, 2026",
-    "prize": "$0",
-    "techTags": [
-      "databases",
-      "machine-learning-ai",
-      "productivity"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1akg0kl"
-  },
-  {
     "id": "dp-vpk9fd",
     "title": "Westlake_Chaparrals_Hack",
     "organizer": "Devpost host",
@@ -140,6 +80,46 @@
     "rawHash": "dp-1q1kgvg"
   },
   {
+    "id": "dp-15dgwzx",
+    "title": "Global AI and Robotics Hackathon 2026",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://aimlhacktathon2026.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-12",
+    "eventDate": "Dec 12 - 13, 2026",
+    "prize": "$0",
+    "techTags": [
+      "machine-learning-ai",
+      "robotic-process-automation",
+      "beginner-friendly"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-15dgwzx"
+  },
+  {
+    "id": "dp-1qajc7c",
+    "title": "UGREEN Hackathon 2026 on AI NAS",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://ugreenhackathon.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-13",
+    "eventDate": "Oct 22 - Dec 13, 2026",
+    "prize": "$46,000",
+    "techTags": [
+      "lifehacks",
+      "machine-learning-ai",
+      "productivity"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1qajc7c"
+  },
+  {
     "id": "dp-bql5t5",
     "title": "bitsxlaMarató 2026",
     "organizer": "Devpost host",
@@ -161,6 +141,27 @@
     "rawHash": "dp-bql5t5"
   },
   {
+    "id": "dp-emot5n",
+    "title": "hack::peel 2026",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://hack-peel.devpost.com/",
+    "source": "Devpost",
+    "isOnline": false,
+    "city": "The Woodlands Secondary School",
+    "registrationDeadline": "2026-12-12",
+    "eventDate": "Dec 12 - 13, 2026",
+    "prize": "$CAD 0",
+    "techTags": [
+      "education",
+      "open-ended",
+      "beginner-friendly"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-emot5n"
+  },
+  {
     "id": "dp-1g539rg",
     "title": "InnovateHER Hackathon: Girls Who Code",
     "organizer": "Devpost host",
@@ -179,6 +180,26 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-1g539rg"
+  },
+  {
+    "id": "dp-1htwa9m",
+    "title": "AI Sprouts Winter Hackathon",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://ai-sprouts-winter-hackathon.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-12",
+    "eventDate": "Dec 12 - 13, 2026",
+    "prize": "$100",
+    "techTags": [
+      "beginner-friendly",
+      "machine-learning-ai",
+      "web"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1htwa9m"
   },
   {
     "id": "dp-qrjs62",
@@ -219,26 +240,6 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-1mjjdy2"
-  },
-  {
-    "id": "dp-1qajc7c",
-    "title": "UGREEN Hackathon 2026 on AI NAS",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://ugreenhackathon.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-16",
-    "eventDate": "Oct 22 - Dec 16, 2026",
-    "prize": "$46,000",
-    "techTags": [
-      "lifehacks",
-      "machine-learning-ai",
-      "productivity"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1qajc7c"
   },
   {
     "id": "dp-17xczow",
@@ -421,6 +422,25 @@
     "rawHash": "dp-rwtwas"
   },
   {
+    "id": "dp-8uyqms",
+    "title": "Hackstead: Winterfest",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://hackstead.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-06",
+    "eventDate": "Dec 06 - 20, 2026",
+    "prize": "$2,930",
+    "techTags": [
+      "beginner-friendly",
+      "machine-learning-ai"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-8uyqms"
+  },
+  {
     "id": "dp-16ih8tm",
     "title": "AccessED Hacks",
     "organizer": "Devpost host",
@@ -439,25 +459,6 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-16ih8tm"
-  },
-  {
-    "id": "dp-8uyqms",
-    "title": "Hackstead: Winterfest",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://hackstead.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-06",
-    "eventDate": "Dec 06 - 20, 2026",
-    "prize": "$2,930",
-    "techTags": [
-      "beginner-friendly",
-      "machine-learning-ai"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-8uyqms"
   },
   {
     "id": "dp-1s4ykwe",

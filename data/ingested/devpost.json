@@ -1,64 +1,23 @@
 [
   {
-    "id": "dp-emot5n",
-    "title": "hack::peel 2026",
+    "id": "dp-cc5b66",
+    "title": "Creators AI Winter Challenge ",
     "organizer": "Devpost host",
     "category": "hackathon",
-    "url": "https://hack-peel.devpost.com/",
-    "source": "Devpost",
-    "isOnline": false,
-    "city": "The Woodlands Secondary School",
-    "registrationDeadline": "2026-12-12",
-    "eventDate": "Dec 12 - 13, 2026",
-    "prize": "$CAD 0",
-    "techTags": [
-      "education",
-      "open-ended",
-      "beginner-friendly"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-emot5n"
-  },
-  {
-    "id": "dp-1g539rg",
-    "title": "InnovateHER Hackathon: Girls Who Code",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://hackathon-girls-who-code.devpost.com/",
+    "url": "https://creators-ai-winter-challenge.devpost.com/",
     "source": "Devpost",
     "isOnline": true,
-    "registrationDeadline": "2026-12-13",
-    "eventDate": "Nov 10 - Dec 13, 2026",
+    "registrationDeadline": "2026-12-14",
+    "eventDate": "Nov 19 - Dec 14, 2026",
     "prize": "$0",
     "techTags": [
-      "beginner-friendly",
-      "open-ended",
-      "social-good"
+      "enterprise",
+      "fintech",
+      "productivity"
     ],
     "status": "open",
     "confidence": "verify",
-    "rawHash": "dp-1g539rg"
-  },
-  {
-    "id": "dp-1htwa9m",
-    "title": "AI Sprouts Winter Hackathon",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://ai-sprouts-winter-hackathon.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-12",
-    "eventDate": "Dec 12 - 13, 2026",
-    "prize": "$100",
-    "techTags": [
-      "beginner-friendly",
-      "machine-learning-ai",
-      "web"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1htwa9m"
+    "rawHash": "dp-cc5b66"
   },
   {
     "id": "dp-ja7mxa",
@@ -79,26 +38,6 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-ja7mxa"
-  },
-  {
-    "id": "dp-cc5b66",
-    "title": "Creators AI Winter Challenge ",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://creators-ai-winter-challenge.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-14",
-    "eventDate": "Nov 19 - Dec 14, 2026",
-    "prize": "$0",
-    "techTags": [
-      "enterprise",
-      "fintech",
-      "productivity"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-cc5b66"
   },
   {
     "id": "dp-qrjs62",
@@ -241,26 +180,6 @@
     "rawHash": "dp-1lrleu7"
   },
   {
-    "id": "dp-1b0qdtw",
-    "title": "Hack4Service: AcessHack",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://hack4service-neurohack.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-07",
-    "eventDate": "Dec 07 - 18, 2026",
-    "prize": "$35",
-    "techTags": [
-      "design",
-      "education",
-      "health"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1b0qdtw"
-  },
-  {
     "id": "dp-98in12",
     "title": "AI Agents for Founders Challenge — HETIC 2026",
     "organizer": "Devpost host",
@@ -279,6 +198,26 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-98in12"
+  },
+  {
+    "id": "dp-1b0qdtw",
+    "title": "Hack4Service: AcessHack",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://hack4service-neurohack.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-07",
+    "eventDate": "Dec 07 - 18, 2026",
+    "prize": "$35",
+    "techTags": [
+      "design",
+      "education",
+      "health"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1b0qdtw"
   },
   {
     "id": "dp-m1ey2i",
@@ -498,6 +437,46 @@
     "rawHash": "dp-1blbsri"
   },
   {
+    "id": "dp-pm0fjc",
+    "title": "Smart Infrastructure",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://smart-infrastructure.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-10",
+    "eventDate": "Dec 10 - 26, 2026",
+    "prize": "$0",
+    "techTags": [
+      "beginner-friendly",
+      "education",
+      "low-no-code"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-pm0fjc"
+  },
+  {
+    "id": "dp-1qiontw",
+    "title": "Computational Science Challenge",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://computational-science.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-10",
+    "eventDate": "Dec 10 - 26, 2026",
+    "prize": "$0",
+    "techTags": [
+      "beginner-friendly",
+      "education",
+      "low-no-code"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1qiontw"
+  },
+  {
     "id": "dp-14ledlh",
     "title": "GenomeX: Decoding the Blueprint of Life",
     "organizer": "Devpost host",
@@ -518,23 +497,42 @@
     "rawHash": "dp-14ledlh"
   },
   {
-    "id": "dp-pm0fjc",
-    "title": "Smart Infrastructure",
+    "id": "dp-13bgwi6",
+    "title": "NeuroQuest - Exploring the Science of the Mind",
     "organizer": "Devpost host",
     "category": "hackathon",
-    "url": "https://smart-infrastructure.devpost.com/",
+    "url": "https://neuro-quest.devpost.com/",
     "source": "Devpost",
     "isOnline": true,
-    "registrationDeadline": "2026-12-10",
-    "eventDate": "Dec 10 - 26, 2026",
+    "registrationDeadline": "2026-12-05",
+    "eventDate": "Dec 05 - 26, 2026",
     "prize": "$0",
     "techTags": [
-      "beginner-friendly",
-      "education",
-      "low-no-code"
+      "databases",
+      "design"
     ],
     "status": "open",
     "confidence": "verify",
-    "rawHash": "dp-pm0fjc"
+    "rawHash": "dp-13bgwi6"
+  },
+  {
+    "id": "dp-1nnkjpp",
+    "title": "BioDiscovery: Exploring the Science of Life",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://biodiscovery.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-05",
+    "eventDate": "Dec 05 - 26, 2026",
+    "prize": "$0",
+    "techTags": [
+      "beginner-friendly",
+      "covid-19",
+      "education"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1nnkjpp"
   }
 ]

@@ -1,65 +1,5 @@
 [
   {
-    "id": "dp-cc5b66",
-    "title": "Creators AI Winter Challenge ",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://creators-ai-winter-challenge.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-14",
-    "eventDate": "Nov 19 - Dec 14, 2026",
-    "prize": "$0",
-    "techTags": [
-      "enterprise",
-      "fintech",
-      "productivity"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-cc5b66"
-  },
-  {
-    "id": "dp-ja7mxa",
-    "title": "Dev Winter of Creativity",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://devwoc.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-02",
-    "eventDate": "Dec 02 - 14, 2026",
-    "prize": "$0",
-    "techTags": [
-      "enterprise",
-      "low-no-code",
-      "productivity"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-ja7mxa"
-  },
-  {
-    "id": "dp-qrjs62",
-    "title": "QNX Global Hackathon",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://qnx.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-15",
-    "eventDate": "Nov 02 - Dec 15, 2026",
-    "prize": "$50,000",
-    "techTags": [
-      "iot",
-      "machine-learning-ai",
-      "open-ended"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-qrjs62"
-  },
-  {
     "id": "dp-1mjjdy2",
     "title": "Silicon Valley Buildathon",
     "organizer": "Devpost host",
@@ -417,6 +357,26 @@
     "rawHash": "dp-1cbevwx"
   },
   {
+    "id": "dp-14ledlh",
+    "title": "GenomeX: Decoding the Blueprint of Life",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://genomex.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-05",
+    "eventDate": "Dec 05 - 26, 2026",
+    "prize": "$0",
+    "techTags": [
+      "ar-vr",
+      "beginner-friendly",
+      "education"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-14ledlh"
+  },
+  {
     "id": "dp-1blbsri",
     "title": "Future Materials",
     "organizer": "Devpost host",
@@ -435,26 +395,6 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-1blbsri"
-  },
-  {
-    "id": "dp-pm0fjc",
-    "title": "Smart Infrastructure",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://smart-infrastructure.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-10",
-    "eventDate": "Dec 10 - 26, 2026",
-    "prize": "$0",
-    "techTags": [
-      "beginner-friendly",
-      "education",
-      "low-no-code"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-pm0fjc"
   },
   {
     "id": "dp-1qiontw",
@@ -477,24 +417,44 @@
     "rawHash": "dp-1qiontw"
   },
   {
-    "id": "dp-14ledlh",
-    "title": "GenomeX: Decoding the Blueprint of Life",
+    "id": "dp-pm0fjc",
+    "title": "Smart Infrastructure",
     "organizer": "Devpost host",
     "category": "hackathon",
-    "url": "https://genomex.devpost.com/",
+    "url": "https://smart-infrastructure.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-10",
+    "eventDate": "Dec 10 - 26, 2026",
+    "prize": "$0",
+    "techTags": [
+      "beginner-friendly",
+      "education",
+      "low-no-code"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-pm0fjc"
+  },
+  {
+    "id": "dp-1nnkjpp",
+    "title": "BioDiscovery: Exploring the Science of Life",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://biodiscovery.devpost.com/",
     "source": "Devpost",
     "isOnline": true,
     "registrationDeadline": "2026-12-05",
     "eventDate": "Dec 05 - 26, 2026",
     "prize": "$0",
     "techTags": [
-      "ar-vr",
       "beginner-friendly",
+      "covid-19",
       "education"
     ],
     "status": "open",
     "confidence": "verify",
-    "rawHash": "dp-14ledlh"
+    "rawHash": "dp-1nnkjpp"
   },
   {
     "id": "dp-13bgwi6",
@@ -516,23 +476,63 @@
     "rawHash": "dp-13bgwi6"
   },
   {
-    "id": "dp-1nnkjpp",
-    "title": "BioDiscovery: Exploring the Science of Life",
+    "id": "dp-1a6atp",
+    "title": "GenHacks",
     "organizer": "Devpost host",
     "category": "hackathon",
-    "url": "https://biodiscovery.devpost.com/",
+    "url": "https://genhacks-open.devpost.com/",
     "source": "Devpost",
     "isOnline": true,
-    "registrationDeadline": "2026-12-05",
-    "eventDate": "Dec 05 - 26, 2026",
-    "prize": "$0",
+    "registrationDeadline": "2026-12-26",
+    "eventDate": "Nov 01 - Dec 26, 2026",
+    "prize": "$CAD 1,050",
     "techTags": [
       "beginner-friendly",
-      "covid-19",
-      "education"
+      "iot",
+      "machine-learning-ai"
     ],
     "status": "open",
     "confidence": "verify",
-    "rawHash": "dp-1nnkjpp"
+    "rawHash": "dp-1a6atp"
+  },
+  {
+    "id": "dp-ra4rq2",
+    "title": "AI for Humanity",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://ai-for-humanity.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-05",
+    "eventDate": "Dec 05 - 27, 2026",
+    "prize": "$0",
+    "techTags": [
+      "ar-vr",
+      "beginner-friendly",
+      "design"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-ra4rq2"
+  },
+  {
+    "id": "dp-cmk8sa",
+    "title": "NeuroAI Hackathon",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://neuroai-hackathon.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-13",
+    "eventDate": "Dec 13 - 27, 2026",
+    "prize": "$50",
+    "techTags": [
+      "machine-learning-ai",
+      "mobile",
+      "web"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-cmk8sa"
   }
 ]

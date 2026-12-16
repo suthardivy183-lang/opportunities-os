@@ -1,45 +1,5 @@
 [
   {
-    "id": "dp-1mjjdy2",
-    "title": "Silicon Valley Buildathon",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://silicon-valley-buildathon.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-15",
-    "eventDate": "Nov 08 - Dec 15, 2026",
-    "prize": "$500",
-    "techTags": [
-      "open-ended",
-      "beginner-friendly",
-      "low-no-code"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1mjjdy2"
-  },
-  {
-    "id": "dp-17xczow",
-    "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://ml-build-challenge-4.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-16",
-    "eventDate": "Nov 01 - Dec 16, 2026",
-    "prize": "$0",
-    "techTags": [
-      "beginner-friendly",
-      "machine-learning-ai",
-      "social-good"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-17xczow"
-  },
-  {
     "id": "dp-18z9drc",
     "title": "Meltdown Hacks",
     "organizer": "Devpost host",
@@ -78,6 +38,46 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-1j09um2"
+  },
+  {
+    "id": "dp-ja7mxa",
+    "title": "Dev Winter of Creativity",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://devwoc.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-02",
+    "eventDate": "Dec 02 - 17, 2026",
+    "prize": "$0",
+    "techTags": [
+      "enterprise",
+      "low-no-code",
+      "productivity"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-ja7mxa"
+  },
+  {
+    "id": "dp-cc5b66",
+    "title": "Creators AI Winter Challenge ",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://creators-ai-winter-challenge.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-17",
+    "eventDate": "Nov 19 - Dec 17, 2026",
+    "prize": "$0",
+    "techTags": [
+      "enterprise",
+      "fintech",
+      "productivity"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-cc5b66"
   },
   {
     "id": "dp-1iw82hu",
@@ -120,26 +120,6 @@
     "rawHash": "dp-1lrleu7"
   },
   {
-    "id": "dp-98in12",
-    "title": "AI Agents for Founders Challenge — HETIC 2026",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://ai-agents-founders-hetic-26.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-18",
-    "eventDate": "Nov 04 - Dec 18, 2026",
-    "prize": "€1,000",
-    "techTags": [
-      "low-no-code",
-      "machine-learning-ai",
-      "productivity"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-98in12"
-  },
-  {
     "id": "dp-1b0qdtw",
     "title": "Hack4Service: AcessHack",
     "organizer": "Devpost host",
@@ -158,6 +138,26 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-1b0qdtw"
+  },
+  {
+    "id": "dp-98in12",
+    "title": "AI Agents for Founders Challenge — HETIC 2026",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://ai-agents-founders-hetic-26.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-18",
+    "eventDate": "Nov 04 - Dec 18, 2026",
+    "prize": "€1,000",
+    "techTags": [
+      "low-no-code",
+      "machine-learning-ai",
+      "productivity"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-98in12"
   },
   {
     "id": "dp-m1ey2i",
@@ -200,6 +200,25 @@
     "rawHash": "dp-rwtwas"
   },
   {
+    "id": "dp-8uyqms",
+    "title": "Hackstead: Winterfest",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://hackstead.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-06",
+    "eventDate": "Dec 06 - 20, 2026",
+    "prize": "$2,930",
+    "techTags": [
+      "beginner-friendly",
+      "machine-learning-ai"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-8uyqms"
+  },
+  {
     "id": "dp-16ih8tm",
     "title": "AccessED Hacks",
     "organizer": "Devpost host",
@@ -218,25 +237,6 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-16ih8tm"
-  },
-  {
-    "id": "dp-8uyqms",
-    "title": "Hackstead: Winterfest",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://hackstead.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-06",
-    "eventDate": "Dec 06 - 20, 2026",
-    "prize": "$2,930",
-    "techTags": [
-      "beginner-friendly",
-      "machine-learning-ai"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-8uyqms"
   },
   {
     "id": "dp-1s4ykwe",
@@ -397,26 +397,6 @@
     "rawHash": "dp-1blbsri"
   },
   {
-    "id": "dp-1qiontw",
-    "title": "Computational Science Challenge",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://computational-science.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-10",
-    "eventDate": "Dec 10 - 26, 2026",
-    "prize": "$0",
-    "techTags": [
-      "beginner-friendly",
-      "education",
-      "low-no-code"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1qiontw"
-  },
-  {
     "id": "dp-pm0fjc",
     "title": "Smart Infrastructure",
     "organizer": "Devpost host",
@@ -435,6 +415,26 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-pm0fjc"
+  },
+  {
+    "id": "dp-1qiontw",
+    "title": "Computational Science Challenge",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://computational-science.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-10",
+    "eventDate": "Dec 10 - 26, 2026",
+    "prize": "$0",
+    "techTags": [
+      "beginner-friendly",
+      "education",
+      "low-no-code"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1qiontw"
   },
   {
     "id": "dp-1nnkjpp",

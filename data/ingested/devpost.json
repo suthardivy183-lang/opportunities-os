@@ -1,25 +1,5 @@
 [
   {
-    "id": "dp-18z9drc",
-    "title": "Meltdown Hacks",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://meltdown-hacks.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-10",
-    "eventDate": "Dec 10 - 16, 2026",
-    "prize": "$CAD 0",
-    "techTags": [
-      "beginner-friendly",
-      "gaming",
-      "open-ended"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-18z9drc"
-  },
-  {
     "id": "dp-1j09um2",
     "title": "Arioron Think 2026",
     "organizer": "Devpost host",
@@ -89,7 +69,7 @@
     "isOnline": true,
     "registrationDeadline": "2026-12-10",
     "eventDate": "Dec 10 - 18, 2026",
-    "prize": "$3,260",
+    "prize": "$0",
     "techTags": [
       "education",
       "beginner-friendly",
@@ -120,24 +100,25 @@
     "rawHash": "dp-1lrleu7"
   },
   {
-    "id": "dp-1b0qdtw",
-    "title": "Hack4Service: AcessHack",
+    "id": "dp-8akxju",
+    "title": "U-Tec Hackathon Gamma",
     "organizer": "Devpost host",
     "category": "hackathon",
-    "url": "https://hack4service-neurohack.devpost.com/",
+    "url": "https://u-tec-hackathon-gamma.devpost.com/",
     "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-07",
-    "eventDate": "Dec 07 - 18, 2026",
-    "prize": "$35",
+    "isOnline": false,
+    "city": "Bharatpur-11, Chitwan",
+    "registrationDeadline": "2026-12-17",
+    "eventDate": "Dec 17 - 18, 2026",
+    "prize": "₹ 100,000",
     "techTags": [
-      "design",
       "education",
-      "health"
+      "health",
+      "social-good"
     ],
     "status": "open",
     "confidence": "verify",
-    "rawHash": "dp-1b0qdtw"
+    "rawHash": "dp-8akxju"
   },
   {
     "id": "dp-98in12",
@@ -158,6 +139,26 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-98in12"
+  },
+  {
+    "id": "dp-1b0qdtw",
+    "title": "Hack4Service: AcessHack",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://hack4service-neurohack.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-07",
+    "eventDate": "Dec 07 - 18, 2026",
+    "prize": "$35",
+    "techTags": [
+      "design",
+      "education",
+      "health"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1b0qdtw"
   },
   {
     "id": "dp-m1ey2i",
@@ -200,25 +201,6 @@
     "rawHash": "dp-rwtwas"
   },
   {
-    "id": "dp-8uyqms",
-    "title": "Hackstead: Winterfest",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://hackstead.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-06",
-    "eventDate": "Dec 06 - 20, 2026",
-    "prize": "$2,930",
-    "techTags": [
-      "beginner-friendly",
-      "machine-learning-ai"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-8uyqms"
-  },
-  {
     "id": "dp-16ih8tm",
     "title": "AccessED Hacks",
     "organizer": "Devpost host",
@@ -237,6 +219,25 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-16ih8tm"
+  },
+  {
+    "id": "dp-8uyqms",
+    "title": "Hackstead: Winterfest",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://hackstead.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-06",
+    "eventDate": "Dec 06 - 20, 2026",
+    "prize": "$2,930",
+    "techTags": [
+      "beginner-friendly",
+      "machine-learning-ai"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-8uyqms"
   },
   {
     "id": "dp-1s4ykwe",
@@ -357,26 +358,6 @@
     "rawHash": "dp-1cbevwx"
   },
   {
-    "id": "dp-14ledlh",
-    "title": "GenomeX: Decoding the Blueprint of Life",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://genomex.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-05",
-    "eventDate": "Dec 05 - 26, 2026",
-    "prize": "$0",
-    "techTags": [
-      "ar-vr",
-      "beginner-friendly",
-      "education"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-14ledlh"
-  },
-  {
     "id": "dp-1blbsri",
     "title": "Future Materials",
     "organizer": "Devpost host",
@@ -415,6 +396,26 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-pm0fjc"
+  },
+  {
+    "id": "dp-14ledlh",
+    "title": "GenomeX: Decoding the Blueprint of Life",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://genomex.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-05",
+    "eventDate": "Dec 05 - 26, 2026",
+    "prize": "$0",
+    "techTags": [
+      "ar-vr",
+      "beginner-friendly",
+      "education"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-14ledlh"
   },
   {
     "id": "dp-1qiontw",

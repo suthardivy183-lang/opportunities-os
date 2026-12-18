@@ -1,45 +1,5 @@
 [
   {
-    "id": "dp-1j09um2",
-    "title": "Arioron Think 2026",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://arioron-think-2026.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-10",
-    "eventDate": "Dec 10 - 17, 2026",
-    "prize": "$0",
-    "techTags": [
-      "beginner-friendly",
-      "education",
-      "social-good"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1j09um2"
-  },
-  {
-    "id": "dp-ja7mxa",
-    "title": "Dev Winter of Creativity",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://devwoc.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-02",
-    "eventDate": "Dec 02 - 17, 2026",
-    "prize": "$0",
-    "techTags": [
-      "enterprise",
-      "low-no-code",
-      "productivity"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-ja7mxa"
-  },
-  {
     "id": "dp-cc5b66",
     "title": "Creators AI Winter Challenge ",
     "organizer": "Devpost host",
@@ -47,8 +7,8 @@
     "url": "https://creators-ai-winter-challenge.devpost.com/",
     "source": "Devpost",
     "isOnline": true,
-    "registrationDeadline": "2026-12-17",
-    "eventDate": "Nov 19 - Dec 17, 2026",
+    "registrationDeadline": "2026-12-18",
+    "eventDate": "Nov 19 - Dec 18, 2026",
     "prize": "$0",
     "techTags": [
       "enterprise",
@@ -60,44 +20,64 @@
     "rawHash": "dp-cc5b66"
   },
   {
-    "id": "dp-1iw82hu",
-    "title": "Ryze Hacks 2026",
+    "id": "dp-ja7mxa",
+    "title": "Dev Winter of Creativity",
     "organizer": "Devpost host",
     "category": "hackathon",
-    "url": "https://ryzehacks.devpost.com/",
+    "url": "https://devwoc.devpost.com/",
     "source": "Devpost",
     "isOnline": true,
-    "registrationDeadline": "2026-12-10",
-    "eventDate": "Dec 10 - 18, 2026",
+    "registrationDeadline": "2026-12-02",
+    "eventDate": "Dec 02 - 18, 2026",
     "prize": "$0",
     "techTags": [
-      "education",
-      "beginner-friendly",
+      "enterprise",
+      "low-no-code",
       "productivity"
     ],
     "status": "open",
     "confidence": "verify",
-    "rawHash": "dp-1iw82hu"
+    "rawHash": "dp-ja7mxa"
   },
   {
-    "id": "dp-1lrleu7",
-    "title": "Innovate for Impact",
+    "id": "dp-1b0qdtw",
+    "title": "Hack4Service: AcessHack",
     "organizer": "Devpost host",
     "category": "hackathon",
-    "url": "https://innovate-for-impact-32265.devpost.com/",
+    "url": "https://hack4service-neurohack.devpost.com/",
     "source": "Devpost",
     "isOnline": true,
-    "registrationDeadline": "2026-12-18",
-    "eventDate": "Nov 29 - Dec 18, 2026",
-    "prize": "$0",
+    "registrationDeadline": "2026-12-07",
+    "eventDate": "Dec 07 - 18, 2026",
+    "prize": "$35",
     "techTags": [
-      "ar-vr",
-      "beginner-friendly",
-      "education"
+      "design",
+      "education",
+      "health"
     ],
     "status": "open",
     "confidence": "verify",
-    "rawHash": "dp-1lrleu7"
+    "rawHash": "dp-1b0qdtw"
+  },
+  {
+    "id": "dp-98in12",
+    "title": "AI Agents for Founders Challenge — HETIC 2026",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://ai-agents-founders-hetic-26.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-18",
+    "eventDate": "Nov 04 - Dec 18, 2026",
+    "prize": "€1,000",
+    "techTags": [
+      "low-no-code",
+      "machine-learning-ai",
+      "productivity"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-98in12"
   },
   {
     "id": "dp-8akxju",
@@ -121,44 +101,24 @@
     "rawHash": "dp-8akxju"
   },
   {
-    "id": "dp-98in12",
-    "title": "AI Agents for Founders Challenge — HETIC 2026",
+    "id": "dp-1iw82hu",
+    "title": "Ryze Hacks 2026",
     "organizer": "Devpost host",
     "category": "hackathon",
-    "url": "https://ai-agents-founders-hetic-26.devpost.com/",
+    "url": "https://ryzehacks.devpost.com/",
     "source": "Devpost",
     "isOnline": true,
-    "registrationDeadline": "2026-12-18",
-    "eventDate": "Nov 04 - Dec 18, 2026",
-    "prize": "€1,000",
+    "registrationDeadline": "2026-12-10",
+    "eventDate": "Dec 10 - 19, 2026",
+    "prize": "$0",
     "techTags": [
-      "low-no-code",
-      "machine-learning-ai",
+      "education",
+      "beginner-friendly",
       "productivity"
     ],
     "status": "open",
     "confidence": "verify",
-    "rawHash": "dp-98in12"
-  },
-  {
-    "id": "dp-1b0qdtw",
-    "title": "Hack4Service: AcessHack",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://hack4service-neurohack.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-07",
-    "eventDate": "Dec 07 - 18, 2026",
-    "prize": "$35",
-    "techTags": [
-      "design",
-      "education",
-      "health"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1b0qdtw"
+    "rawHash": "dp-1iw82hu"
   },
   {
     "id": "dp-m1ey2i",
@@ -260,6 +220,25 @@
     "rawHash": "dp-1s4ykwe"
   },
   {
+    "id": "dp-1hljy2i",
+    "title": "UF in Brazil AI Hackathon ",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://uf-in-brazil-ai-hackathon.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-17",
+    "eventDate": "Dec 17 - 21, 2026",
+    "prize": "$0",
+    "techTags": [
+      "machine-learning-ai",
+      "mobile"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1hljy2i"
+  },
+  {
     "id": "dp-1kcx7ea",
     "title": "Codegeist 2026: Build with context. Ship with confidence.",
     "organizer": "Devpost host",
@@ -358,31 +337,11 @@
     "rawHash": "dp-1cbevwx"
   },
   {
-    "id": "dp-1blbsri",
-    "title": "Future Materials",
+    "id": "dp-1qiontw",
+    "title": "Computational Science Challenge",
     "organizer": "Devpost host",
     "category": "hackathon",
-    "url": "https://future-materials.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-10",
-    "eventDate": "Dec 10 - 26, 2026",
-    "prize": "$0",
-    "techTags": [
-      "beginner-friendly",
-      "design",
-      "devops"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1blbsri"
-  },
-  {
-    "id": "dp-pm0fjc",
-    "title": "Smart Infrastructure",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://smart-infrastructure.devpost.com/",
+    "url": "https://computational-science.devpost.com/",
     "source": "Devpost",
     "isOnline": true,
     "registrationDeadline": "2026-12-10",
@@ -395,7 +354,7 @@
     ],
     "status": "open",
     "confidence": "verify",
-    "rawHash": "dp-pm0fjc"
+    "rawHash": "dp-1qiontw"
   },
   {
     "id": "dp-14ledlh",
@@ -418,11 +377,11 @@
     "rawHash": "dp-14ledlh"
   },
   {
-    "id": "dp-1qiontw",
-    "title": "Computational Science Challenge",
+    "id": "dp-pm0fjc",
+    "title": "Smart Infrastructure",
     "organizer": "Devpost host",
     "category": "hackathon",
-    "url": "https://computational-science.devpost.com/",
+    "url": "https://smart-infrastructure.devpost.com/",
     "source": "Devpost",
     "isOnline": true,
     "registrationDeadline": "2026-12-10",
@@ -435,7 +394,46 @@
     ],
     "status": "open",
     "confidence": "verify",
-    "rawHash": "dp-1qiontw"
+    "rawHash": "dp-pm0fjc"
+  },
+  {
+    "id": "dp-1blbsri",
+    "title": "Future Materials",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://future-materials.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-10",
+    "eventDate": "Dec 10 - 26, 2026",
+    "prize": "$0",
+    "techTags": [
+      "beginner-friendly",
+      "design",
+      "devops"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1blbsri"
+  },
+  {
+    "id": "dp-13bgwi6",
+    "title": "NeuroQuest - Exploring the Science of the Mind",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://neuro-quest.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-05",
+    "eventDate": "Dec 05 - 26, 2026",
+    "prize": "$0",
+    "techTags": [
+      "databases",
+      "design"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-13bgwi6"
   },
   {
     "id": "dp-1nnkjpp",
@@ -456,25 +454,6 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-1nnkjpp"
-  },
-  {
-    "id": "dp-13bgwi6",
-    "title": "NeuroQuest - Exploring the Science of the Mind",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://neuro-quest.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-05",
-    "eventDate": "Dec 05 - 26, 2026",
-    "prize": "$0",
-    "techTags": [
-      "databases",
-      "design"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-13bgwi6"
   },
   {
     "id": "dp-1a6atp",
@@ -535,5 +514,25 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-cmk8sa"
+  },
+  {
+    "id": "dp-f6astk",
+    "title": "UrbanForge: Engineering Tomorrow's Cities",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://urbanforge.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-01",
+    "eventDate": "Dec 01 - 28, 2026",
+    "prize": "$0",
+    "techTags": [
+      "ar-vr",
+      "design",
+      "education"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-f6astk"
   }
 ]

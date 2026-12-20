@@ -1,45 +1,5 @@
 [
   {
-    "id": "dp-rwtwas",
-    "title": "Global Perceive Drawing Challenge  ",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://perceive-drawing-challenge.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-20",
-    "eventDate": "Nov 23 - Dec 20, 2026",
-    "prize": "$50",
-    "techTags": [
-      "beginner-friendly",
-      "design",
-      "music-art"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-rwtwas"
-  },
-  {
-    "id": "dp-m1ey2i",
-    "title": "STEM For Tomorrow",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://stem-for-tomorrow.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-20",
-    "eventDate": "Nov 30 - Dec 20, 2026",
-    "prize": "$100",
-    "techTags": [
-      "ar-vr",
-      "beginner-friendly",
-      "social-good"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-m1ey2i"
-  },
-  {
     "id": "dp-1jtu7sq",
     "title": "OVO Hack 48",
     "organizer": "Devpost host",
@@ -58,6 +18,26 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-1jtu7sq"
+  },
+  {
+    "id": "dp-46surp",
+    "title": "STEM2Connect AI Hackathon",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://stem2connect-online-hackathon.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-20",
+    "eventDate": "Oct 17 - Dec 20, 2026",
+    "prize": "$0",
+    "techTags": [
+      "beginner-friendly",
+      "education",
+      "web"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-46surp"
   },
   {
     "id": "dp-1af9rqb",
@@ -81,26 +61,6 @@
     "rawHash": "dp-1af9rqb"
   },
   {
-    "id": "dp-16ih8tm",
-    "title": "AccessED Hacks",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://accessed-hacks.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-20",
-    "eventDate": "Oct 17 - Dec 20, 2026",
-    "prize": "$225",
-    "techTags": [
-      "beginner-friendly",
-      "education",
-      "social-good"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-16ih8tm"
-  },
-  {
     "id": "dp-ja7mxa",
     "title": "Dev Winter of Creativity",
     "organizer": "Devpost host",
@@ -119,6 +79,26 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-ja7mxa"
+  },
+  {
+    "id": "dp-16ih8tm",
+    "title": "AccessED Hacks",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://accessed-hacks.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-20",
+    "eventDate": "Oct 17 - Dec 20, 2026",
+    "prize": "$225",
+    "techTags": [
+      "beginner-friendly",
+      "education",
+      "social-good"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-16ih8tm"
   },
   {
     "id": "dp-cc5b66",
@@ -318,64 +298,24 @@
     "rawHash": "dp-1cbevwx"
   },
   {
-    "id": "dp-14ledlh",
-    "title": "GenomeX: Decoding the Blueprint of Life",
+    "id": "dp-rwtwas",
+    "title": "Global Perceive Drawing Challenge  ",
     "organizer": "Devpost host",
     "category": "hackathon",
-    "url": "https://genomex.devpost.com/",
+    "url": "https://perceive-drawing-challenge.devpost.com/",
     "source": "Devpost",
     "isOnline": true,
-    "registrationDeadline": "2026-12-05",
-    "eventDate": "Dec 05 - 26, 2026",
-    "prize": "$0",
-    "techTags": [
-      "ar-vr",
-      "beginner-friendly",
-      "education"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-14ledlh"
-  },
-  {
-    "id": "dp-1blbsri",
-    "title": "Future Materials",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://future-materials.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-10",
-    "eventDate": "Dec 10 - 26, 2026",
-    "prize": "$0",
+    "registrationDeadline": "2026-12-26",
+    "eventDate": "Nov 23 - Dec 26, 2026",
+    "prize": "$50",
     "techTags": [
       "beginner-friendly",
       "design",
-      "devops"
+      "music-art"
     ],
     "status": "open",
     "confidence": "verify",
-    "rawHash": "dp-1blbsri"
-  },
-  {
-    "id": "dp-pm0fjc",
-    "title": "Smart Infrastructure",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://smart-infrastructure.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-10",
-    "eventDate": "Dec 10 - 26, 2026",
-    "prize": "$0",
-    "techTags": [
-      "beginner-friendly",
-      "education",
-      "low-no-code"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-pm0fjc"
+    "rawHash": "dp-rwtwas"
   },
   {
     "id": "dp-1qiontw",
@@ -398,24 +338,64 @@
     "rawHash": "dp-1qiontw"
   },
   {
-    "id": "dp-1nnkjpp",
-    "title": "BioDiscovery: Exploring the Science of Life",
+    "id": "dp-pm0fjc",
+    "title": "Smart Infrastructure",
     "organizer": "Devpost host",
     "category": "hackathon",
-    "url": "https://biodiscovery.devpost.com/",
+    "url": "https://smart-infrastructure.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-10",
+    "eventDate": "Dec 10 - 26, 2026",
+    "prize": "$0",
+    "techTags": [
+      "beginner-friendly",
+      "education",
+      "low-no-code"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-pm0fjc"
+  },
+  {
+    "id": "dp-1blbsri",
+    "title": "Future Materials",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://future-materials.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-10",
+    "eventDate": "Dec 10 - 26, 2026",
+    "prize": "$0",
+    "techTags": [
+      "beginner-friendly",
+      "design",
+      "devops"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1blbsri"
+  },
+  {
+    "id": "dp-14ledlh",
+    "title": "GenomeX: Decoding the Blueprint of Life",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://genomex.devpost.com/",
     "source": "Devpost",
     "isOnline": true,
     "registrationDeadline": "2026-12-05",
     "eventDate": "Dec 05 - 26, 2026",
     "prize": "$0",
     "techTags": [
+      "ar-vr",
       "beginner-friendly",
-      "covid-19",
       "education"
     ],
     "status": "open",
     "confidence": "verify",
-    "rawHash": "dp-1nnkjpp"
+    "rawHash": "dp-14ledlh"
   },
   {
     "id": "dp-13bgwi6",
@@ -435,6 +415,26 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-13bgwi6"
+  },
+  {
+    "id": "dp-1nnkjpp",
+    "title": "BioDiscovery: Exploring the Science of Life",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://biodiscovery.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-05",
+    "eventDate": "Dec 05 - 26, 2026",
+    "prize": "$0",
+    "techTags": [
+      "beginner-friendly",
+      "covid-19",
+      "education"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1nnkjpp"
   },
   {
     "id": "dp-1a6atp",

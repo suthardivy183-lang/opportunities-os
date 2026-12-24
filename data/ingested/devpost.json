@@ -1,45 +1,5 @@
 [
   {
-    "id": "dp-cc5b66",
-    "title": "Creators AI Winter Challenge ",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://creators-ai-winter-challenge.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-23",
-    "eventDate": "Nov 19 - Dec 23, 2026",
-    "prize": "$0",
-    "techTags": [
-      "enterprise",
-      "fintech",
-      "productivity"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-cc5b66"
-  },
-  {
-    "id": "dp-ja7mxa",
-    "title": "Dev Winter of Creativity",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://devwoc.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-02",
-    "eventDate": "Dec 02 - 23, 2026",
-    "prize": "$0",
-    "techTags": [
-      "enterprise",
-      "low-no-code",
-      "productivity"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-ja7mxa"
-  },
-  {
     "id": "dp-1lmua53",
     "title": "Inceptrix 3.0",
     "organizer": "Devpost host",
@@ -58,6 +18,26 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-1lmua53"
+  },
+  {
+    "id": "dp-cc5b66",
+    "title": "Creators AI Winter Challenge ",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://creators-ai-winter-challenge.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-24",
+    "eventDate": "Nov 19 - Dec 24, 2026",
+    "prize": "$0",
+    "techTags": [
+      "enterprise",
+      "fintech",
+      "productivity"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-cc5b66"
   },
   {
     "id": "dp-19d9b9q",
@@ -79,6 +59,26 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-19d9b9q"
+  },
+  {
+    "id": "dp-ja7mxa",
+    "title": "Dev Winter of Creativity",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://devwoc.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-02",
+    "eventDate": "Dec 02 - 24, 2026",
+    "prize": "$0",
+    "techTags": [
+      "enterprise",
+      "low-no-code",
+      "productivity"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-ja7mxa"
   },
   {
     "id": "dp-1uav19l",
@@ -201,11 +201,11 @@
     "rawHash": "dp-rwtwas"
   },
   {
-    "id": "dp-pm0fjc",
-    "title": "Smart Infrastructure",
+    "id": "dp-1qiontw",
+    "title": "Computational Science Challenge",
     "organizer": "Devpost host",
     "category": "hackathon",
-    "url": "https://smart-infrastructure.devpost.com/",
+    "url": "https://computational-science.devpost.com/",
     "source": "Devpost",
     "isOnline": true,
     "registrationDeadline": "2026-12-10",
@@ -213,12 +213,12 @@
     "prize": "$0",
     "techTags": [
       "beginner-friendly",
-      "iot",
-      "social-good"
+      "education",
+      "machine-learning-ai"
     ],
     "status": "open",
     "confidence": "verify",
-    "rawHash": "dp-pm0fjc"
+    "rawHash": "dp-1qiontw"
   },
   {
     "id": "dp-14ledlh",
@@ -241,26 +241,6 @@
     "rawHash": "dp-14ledlh"
   },
   {
-    "id": "dp-1qiontw",
-    "title": "Computational Science Challenge",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://computational-science.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-10",
-    "eventDate": "Dec 10 - 26, 2026",
-    "prize": "$0",
-    "techTags": [
-      "beginner-friendly",
-      "education",
-      "machine-learning-ai"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1qiontw"
-  },
-  {
     "id": "dp-1blbsri",
     "title": "Future Materials",
     "organizer": "Devpost host",
@@ -279,6 +259,26 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-1blbsri"
+  },
+  {
+    "id": "dp-pm0fjc",
+    "title": "Smart Infrastructure",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://smart-infrastructure.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-10",
+    "eventDate": "Dec 10 - 26, 2026",
+    "prize": "$0",
+    "techTags": [
+      "beginner-friendly",
+      "iot",
+      "social-good"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-pm0fjc"
   },
   {
     "id": "dp-13bgwi6",
@@ -421,26 +421,6 @@
     "rawHash": "dp-1dekb5d"
   },
   {
-    "id": "dp-1bv6hpm",
-    "title": "ForgeHacks December 2026",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://forgehacks-december-2026.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-20",
-    "eventDate": "Dec 20 - 27, 2026",
-    "prize": "$33,001",
-    "techTags": [
-      "beginner-friendly",
-      "machine-learning-ai",
-      "social-good"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1bv6hpm"
-  },
-  {
     "id": "dp-1hwmpr5",
     "title": "Global Mathematical Modeling & Innovation Challenge",
     "organizer": "Devpost host",
@@ -459,6 +439,26 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-1hwmpr5"
+  },
+  {
+    "id": "dp-1bv6hpm",
+    "title": "ForgeHacks December 2026",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://forgehacks-december-2026.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-20",
+    "eventDate": "Dec 20 - 27, 2026",
+    "prize": "$33,001",
+    "techTags": [
+      "beginner-friendly",
+      "machine-learning-ai",
+      "social-good"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1bv6hpm"
   },
   {
     "id": "dp-cmk8sa",

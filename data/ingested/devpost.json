@@ -1,204 +1,5 @@
 [
   {
-    "id": "dp-1af9rqb",
-    "title": "Christmas Build Cafe – Kiro Build Challenge",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://christmas-build-cafe-kiro.devpost.com/",
-    "source": "Devpost",
-    "isOnline": false,
-    "city": "COCIS Block A Level 4 Conference Room",
-    "registrationDeadline": "2026-12-19",
-    "eventDate": "Dec 19 - 25, 2026",
-    "prize": "$0",
-    "techTags": [
-      "beginner-friendly",
-      "machine-learning-ai",
-      "open-ended"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1af9rqb"
-  },
-  {
-    "id": "dp-ow1zcq",
-    "title": "MCA 2026 projects",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://mca-2026-projects.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-25",
-    "eventDate": "Feb 27 - Dec 25, 2026",
-    "prize": "$0",
-    "techTags": [
-      "beginner-friendly"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-ow1zcq"
-  },
-  {
-    "id": "dp-ja7mxa",
-    "title": "Dev Winter of Creativity",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://devwoc.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-02",
-    "eventDate": "Dec 02 - 25, 2026",
-    "prize": "$0",
-    "techTags": [
-      "enterprise",
-      "low-no-code",
-      "productivity"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-ja7mxa"
-  },
-  {
-    "id": "dp-cc5b66",
-    "title": "Creators AI Winter Challenge ",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://creators-ai-winter-challenge.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-25",
-    "eventDate": "Nov 19 - Dec 25, 2026",
-    "prize": "$0",
-    "techTags": [
-      "enterprise",
-      "fintech",
-      "productivity"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-cc5b66"
-  },
-  {
-    "id": "dp-1cbevwx",
-    "title": "SLAY HACKS",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://slayy-hacks.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-25",
-    "eventDate": "Nov 07 - Dec 25, 2026",
-    "prize": "$4,500",
-    "techTags": [
-      "beginner-friendly",
-      "open-ended",
-      "machine-learning-ai"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1cbevwx"
-  },
-  {
-    "id": "dp-rwtwas",
-    "title": "Global Perceive Drawing Challenge  ",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://perceive-drawing-challenge.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-26",
-    "eventDate": "Nov 23 - Dec 26, 2026",
-    "prize": "$50",
-    "techTags": [
-      "beginner-friendly",
-      "design",
-      "music-art"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-rwtwas"
-  },
-  {
-    "id": "dp-14ledlh",
-    "title": "GenomeX: Decoding the Blueprint of Life",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://genomex.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-05",
-    "eventDate": "Dec 05 - 26, 2026",
-    "prize": "$0",
-    "techTags": [
-      "beginner-friendly",
-      "education",
-      "health"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-14ledlh"
-  },
-  {
-    "id": "dp-1blbsri",
-    "title": "Future Materials",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://future-materials.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-10",
-    "eventDate": "Dec 10 - 26, 2026",
-    "prize": "$0",
-    "techTags": [
-      "beginner-friendly",
-      "design",
-      "education"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1blbsri"
-  },
-  {
-    "id": "dp-pm0fjc",
-    "title": "Smart Infrastructure",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://smart-infrastructure.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-10",
-    "eventDate": "Dec 10 - 26, 2026",
-    "prize": "$0",
-    "techTags": [
-      "beginner-friendly",
-      "iot",
-      "social-good"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-pm0fjc"
-  },
-  {
-    "id": "dp-1qiontw",
-    "title": "Computational Science Challenge",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://computational-science.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-10",
-    "eventDate": "Dec 10 - 26, 2026",
-    "prize": "$0",
-    "techTags": [
-      "beginner-friendly",
-      "education",
-      "machine-learning-ai"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1qiontw"
-  },
-  {
     "id": "dp-1nnkjpp",
     "title": "BioDiscovery: Exploring the Science of Life",
     "organizer": "Devpost host",
@@ -217,26 +18,6 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-1nnkjpp"
-  },
-  {
-    "id": "dp-13bgwi6",
-    "title": "NeuroQuest - Exploring the Science of the Mind",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://neuro-quest.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-05",
-    "eventDate": "Dec 05 - 26, 2026",
-    "prize": "$0",
-    "techTags": [
-      "beginner-friendly",
-      "health",
-      "machine-learning-ai"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-13bgwi6"
   },
   {
     "id": "dp-19dftbi",
@@ -259,6 +40,26 @@
     "rawHash": "dp-19dftbi"
   },
   {
+    "id": "dp-ja7mxa",
+    "title": "Dev Winter of Creativity",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://devwoc.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-02",
+    "eventDate": "Dec 02 - 26, 2026",
+    "prize": "$0",
+    "techTags": [
+      "enterprise",
+      "low-no-code",
+      "productivity"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-ja7mxa"
+  },
+  {
     "id": "dp-1a6atp",
     "title": "GenHacks",
     "organizer": "Devpost host",
@@ -277,6 +78,27 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-1a6atp"
+  },
+  {
+    "id": "dp-1uav19l",
+    "title": "CodeStorm Karachi - Hack Day 2026",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://codestorm-karachi-hack-day.devpost.com/",
+    "source": "Devpost",
+    "isOnline": false,
+    "city": "Saylani IT Training",
+    "registrationDeadline": "2026-12-22",
+    "eventDate": "Dec 22 - 26, 2026",
+    "prize": "$100",
+    "techTags": [
+      "iot",
+      "enterprise",
+      "fintech"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1uav19l"
   },
   {
     "id": "dp-6lbrn8",
@@ -440,6 +262,26 @@
     "rawHash": "dp-1sscc4a"
   },
   {
+    "id": "dp-1mjjdy2",
+    "title": "Silicon Valley Buildathon",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://silicon-valley-buildathon.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-28",
+    "eventDate": "Nov 08 - Dec 28, 2026",
+    "prize": "$500",
+    "techTags": [
+      "open-ended",
+      "beginner-friendly",
+      "low-no-code"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1mjjdy2"
+  },
+  {
     "id": "dp-9ebws",
     "title": "ConstructEd 2026",
     "organizer": "Devpost host",
@@ -458,6 +300,26 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-9ebws"
+  },
+  {
+    "id": "dp-13bgwi6",
+    "title": "NeuroQuest - Exploring the Science of the Mind",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://neuro-quest.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-05",
+    "eventDate": "Dec 05 - 30, 2026",
+    "prize": "$0",
+    "techTags": [
+      "beginner-friendly",
+      "health",
+      "machine-learning-ai"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-13bgwi6"
   },
   {
     "id": "dp-113yis8",
@@ -536,5 +398,143 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-1nnrksa"
+  },
+  {
+    "id": "dp-1rknls6",
+    "title": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://305codefestdec2026.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-01",
+    "eventDate": "Dec 01 - 31, 2026",
+    "prize": "$0",
+    "techTags": [
+      "beginner-friendly",
+      "cybersecurity",
+      "education"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1rknls6"
+  },
+  {
+    "id": "dp-bvdyvl",
+    "title": "InnovArt 2027: Art and Technology Hack Day",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://innovart2027.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-01-02",
+    "eventDate": "Aug 23, 2026 - Jan 02, 2027",
+    "prize": "$0",
+    "techTags": [
+      "music-art",
+      "beginner-friendly",
+      "open-ended"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-bvdyvl"
+  },
+  {
+    "id": "dp-1t5ytl6",
+    "title": "AQX Sports Analytics Data Bowl 5.0",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://aqxanalyticsfive.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-01-05",
+    "eventDate": "Dec 20, 2026 - Jan 05, 2027",
+    "prize": "$0",
+    "techTags": [
+      "beginner-friendly",
+      "databases",
+      "gaming"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1t5ytl6"
+  },
+  {
+    "id": "dp-tjmw8t",
+    "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://codethecure-winter-hackathon.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-01-06",
+    "eventDate": "Dec 19, 2026 - Jan 06, 2027",
+    "prize": "$0",
+    "techTags": [
+      "education",
+      "health",
+      "beginner-friendly"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-tjmw8t"
+  },
+  {
+    "id": "dp-51xk1g",
+    "title": "AI in Finance: Investing & Financial Decisions",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://ai-in-finance-investing.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-01-10",
+    "eventDate": "Dec 10, 2026 - Jan 10, 2027",
+    "prize": "$0",
+    "techTags": [
+      "beginner-friendly",
+      "fintech",
+      "machine-learning-ai"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-51xk1g"
+  },
+  {
+    "id": "dp-1nku0nm",
+    "title": "Open Agentic Web Challenge",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://cognizant-agenticweb.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-01-11",
+    "eventDate": "Nov 11, 2026 - Jan 11, 2027",
+    "prize": "$10,000",
+    "techTags": [
+      "machine-learning-ai",
+      "web",
+      "social-good"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1nku0nm"
+  },
+  {
+    "id": "dp-1utlxp6",
+    "title": "NUS FinTech Summit 2027",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://nus-fintech-summit-2027.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-01-12",
+    "eventDate": "Dec 23, 2026 - Jan 12, 2027",
+    "prize": "$0",
+    "techTags": [
+      "fintech"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1utlxp6"
   }
 ]

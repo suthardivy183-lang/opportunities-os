@@ -1,105 +1,5 @@
 [
   {
-    "id": "dp-1dekb5d",
-    "title": "checkpoint x lineage — unfinished business",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://checkpoint-x-lineage.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-21",
-    "eventDate": "Dec 21 - 27, 2026",
-    "prize": "$25,563",
-    "techTags": [
-      "beginner-friendly",
-      "machine-learning-ai",
-      "open-ended"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1dekb5d"
-  },
-  {
-    "id": "dp-1hwmpr5",
-    "title": "Global Mathematical Modeling & Innovation Challenge",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://gil-math-modeling.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-20",
-    "eventDate": "Dec 20 - 27, 2026",
-    "prize": "$0",
-    "techTags": [
-      "beginner-friendly",
-      "education",
-      "low-no-code"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1hwmpr5"
-  },
-  {
-    "id": "dp-1bv6hpm",
-    "title": "ForgeHacks December 2026",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://forgehacks-december-2026.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-20",
-    "eventDate": "Dec 20 - 27, 2026",
-    "prize": "$33,001",
-    "techTags": [
-      "beginner-friendly",
-      "machine-learning-ai",
-      "social-good"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1bv6hpm"
-  },
-  {
-    "id": "dp-ja7mxa",
-    "title": "Dev Winter of Creativity",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://devwoc.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-02",
-    "eventDate": "Dec 02 - 27, 2026",
-    "prize": "$0",
-    "techTags": [
-      "enterprise",
-      "low-no-code",
-      "productivity"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-ja7mxa"
-  },
-  {
-    "id": "dp-cmk8sa",
-    "title": "NeuroAI Hackathon",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://neuroai-hackathon.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-13",
-    "eventDate": "Dec 13 - 27, 2026",
-    "prize": "$50",
-    "techTags": [
-      "machine-learning-ai",
-      "mobile",
-      "web"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-cmk8sa"
-  },
-  {
     "id": "dp-f6astk",
     "title": "UrbanForge: Engineering Tomorrow's Cities",
     "organizer": "Devpost host",
@@ -118,6 +18,26 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-f6astk"
+  },
+  {
+    "id": "dp-ja7mxa",
+    "title": "Dev Winter of Creativity",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://devwoc.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-02",
+    "eventDate": "Dec 02 - 28, 2026",
+    "prize": "$0",
+    "techTags": [
+      "enterprise",
+      "low-no-code",
+      "productivity"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-ja7mxa"
   },
   {
     "id": "dp-1sscc4a",
@@ -328,7 +248,7 @@
     "isOnline": true,
     "registrationDeadline": "2026-01-03",
     "eventDate": "Dec 27, 2026 - Jan 03, 2027",
-    "prize": "$CAD 1,540",
+    "prize": "$CAD 1,900",
     "techTags": [
       "beginner-friendly",
       "health",
@@ -357,6 +277,26 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-1ercr6i"
+  },
+  {
+    "id": "dp-a4k0qs",
+    "title": "VentureForge: Winter Break Startup Challenge",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://ventureforge.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-01-03",
+    "eventDate": "Dec 27, 2026 - Jan 03, 2027",
+    "prize": "$0",
+    "techTags": [
+      "beginner-friendly",
+      "low-no-code",
+      "social-good"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-a4k0qs"
   },
   {
     "id": "dp-1t5ytl6",
@@ -535,5 +475,63 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-1d12pdm"
+  },
+  {
+    "id": "dp-1gp7yd6",
+    "title": "Syntax Hacks 2026",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://syntax-hacks-2026.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-01-17",
+    "eventDate": "Dec 14, 2026 - Jan 17, 2027",
+    "prize": "$0",
+    "techTags": [
+      "open-ended"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1gp7yd6"
+  },
+  {
+    "id": "dp-afjm04",
+    "title": "Cosmo Hacks 2026",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://cosmohacks.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-01-18",
+    "eventDate": "Dec 19, 2026 - Jan 18, 2027",
+    "prize": "$1,700",
+    "techTags": [
+      "beginner-friendly",
+      "open-ended",
+      "education"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-afjm04"
+  },
+  {
+    "id": "dp-155gh24",
+    "title": "AWS Partnerships re:Imagined - Agents and Automations Hackathon",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://awspartnerautomation.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-01-20",
+    "eventDate": "Nov 18, 2026 - Jan 20, 2027",
+    "prize": "$40,000",
+    "techTags": [
+      "machine-learning-ai",
+      "enterprise",
+      "productivity"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-155gh24"
   }
 ]

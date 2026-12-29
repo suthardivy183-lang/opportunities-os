@@ -1,25 +1,5 @@
 [
   {
-    "id": "dp-f6astk",
-    "title": "UrbanForge: Engineering Tomorrow's Cities",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://urbanforge.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-01",
-    "eventDate": "Dec 01 - 28, 2026",
-    "prize": "$0",
-    "techTags": [
-      "beginner-friendly",
-      "machine-learning-ai",
-      "social-good"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-f6astk"
-  },
-  {
     "id": "dp-ja7mxa",
     "title": "Dev Winter of Creativity",
     "organizer": "Devpost host",
@@ -28,7 +8,7 @@
     "source": "Devpost",
     "isOnline": true,
     "registrationDeadline": "2026-12-02",
-    "eventDate": "Dec 02 - 28, 2026",
+    "eventDate": "Dec 02 - 29, 2026",
     "prize": "$0",
     "techTags": [
       "enterprise",
@@ -38,67 +18,6 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-ja7mxa"
-  },
-  {
-    "id": "dp-1sscc4a",
-    "title": "Agora Edtech Sprint (HCM)",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://agora-edtech-sprint-hcm.devpost.com/",
-    "source": "Devpost",
-    "isOnline": false,
-    "city": "Vietnam",
-    "registrationDeadline": "2026-12-22",
-    "eventDate": "Dec 22 - 28, 2026",
-    "prize": "$8,000",
-    "techTags": [
-      "communication",
-      "devops",
-      "web"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1sscc4a"
-  },
-  {
-    "id": "dp-1mjjdy2",
-    "title": "Silicon Valley Buildathon",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://silicon-valley-buildathon.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-28",
-    "eventDate": "Nov 08 - Dec 28, 2026",
-    "prize": "$500",
-    "techTags": [
-      "open-ended",
-      "beginner-friendly",
-      "low-no-code"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1mjjdy2"
-  },
-  {
-    "id": "dp-9ebws",
-    "title": "ConstructEd 2026",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://constructed-2026.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-08",
-    "eventDate": "Dec 08 - 29, 2026",
-    "prize": "$500",
-    "techTags": [
-      "education",
-      "machine-learning-ai",
-      "open-ended"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-9ebws"
   },
   {
     "id": "dp-13bgwi6",
@@ -533,5 +452,85 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-155gh24"
+  },
+  {
+    "id": "dp-crnm3w",
+    "title": "HackTheFashion Global'26",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://hackthefashion-global-26.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-01-21",
+    "eventDate": "Dec 08, 2026 - Jan 21, 2027",
+    "prize": "$5,000",
+    "techTags": [
+      "ar-vr",
+      "beginner-friendly",
+      "machine-learning-ai"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-crnm3w"
+  },
+  {
+    "id": "dp-1ao1k4",
+    "title": "unihacks",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://unihacks-youth.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-01-25",
+    "eventDate": "Nov 15, 2026 - Jan 25, 2027",
+    "prize": "$0",
+    "techTags": [
+      "beginner-friendly",
+      "education",
+      "social-good"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1ao1k4"
+  },
+  {
+    "id": "dp-1k640xx",
+    "title": "Learn AR with SPECS",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://learn-specs.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-01-25",
+    "eventDate": "Dec 22, 2026 - Jan 25, 2027",
+    "prize": "$2,500",
+    "techTags": [
+      "ar-vr",
+      "machine-learning-ai",
+      "design"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1k640xx"
+  },
+  {
+    "id": "dp-1btbua8",
+    "title": "Twilio Voice AI Hackathon",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://twilio.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-01-25",
+    "eventDate": "Dec 01, 2026 - Jan 25, 2027",
+    "prize": "$30,000",
+    "techTags": [
+      "machine-learning-ai",
+      "communication",
+      "voice-skills"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1btbua8"
   }
 ]

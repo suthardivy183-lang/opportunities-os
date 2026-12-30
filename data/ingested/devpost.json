@@ -1,43 +1,22 @@
 [
   {
-    "id": "dp-ja7mxa",
-    "title": "Dev Winter of Creativity",
+    "id": "dp-gq03cq",
+    "title": "Export Test Hackathon",
     "organizer": "Devpost host",
     "category": "hackathon",
-    "url": "https://devwoc.devpost.com/",
+    "url": "https://export-test-hackathon.devpost.com/",
     "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-02",
-    "eventDate": "Dec 02 - 29, 2026",
+    "isOnline": false,
+    "city": "Price Center",
+    "registrationDeadline": "2026-12-30",
+    "eventDate": "Dec 30, 2026",
     "prize": "$0",
     "techTags": [
-      "enterprise",
-      "low-no-code",
-      "productivity"
+      "social-good"
     ],
     "status": "open",
     "confidence": "verify",
-    "rawHash": "dp-ja7mxa"
-  },
-  {
-    "id": "dp-13bgwi6",
-    "title": "NeuroQuest - Exploring the Science of the Mind",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://neuro-quest.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-05",
-    "eventDate": "Dec 05 - 30, 2026",
-    "prize": "$0",
-    "techTags": [
-      "beginner-friendly",
-      "health",
-      "machine-learning-ai"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-13bgwi6"
+    "rawHash": "dp-gq03cq"
   },
   {
     "id": "dp-113yis8",
@@ -58,6 +37,26 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-113yis8"
+  },
+  {
+    "id": "dp-ja7mxa",
+    "title": "Dev Winter of Creativity",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://devwoc.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-02",
+    "eventDate": "Dec 02 - 30, 2026",
+    "prize": "$0",
+    "techTags": [
+      "enterprise",
+      "low-no-code",
+      "productivity"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-ja7mxa"
   },
   {
     "id": "dp-ldmv8a",
@@ -196,6 +195,26 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-1ercr6i"
+  },
+  {
+    "id": "dp-6d9zyy",
+    "title": "BeyondTomorrow Summit",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://beyondtomorrow-summit.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-01-03",
+    "eventDate": "Dec 29, 2026 - Jan 03, 2027",
+    "prize": "$1,750",
+    "techTags": [
+      "enterprise",
+      "fintech",
+      "health"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-6d9zyy"
   },
   {
     "id": "dp-a4k0qs",
@@ -512,25 +531,5 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-1k640xx"
-  },
-  {
-    "id": "dp-1btbua8",
-    "title": "Twilio Voice AI Hackathon",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://twilio.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-01-25",
-    "eventDate": "Dec 01, 2026 - Jan 25, 2027",
-    "prize": "$30,000",
-    "techTags": [
-      "machine-learning-ai",
-      "communication",
-      "voice-skills"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1btbua8"
   }
 ]

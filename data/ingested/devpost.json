@@ -1,64 +1,5 @@
 [
   {
-    "id": "dp-gq03cq",
-    "title": "Export Test Hackathon",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://export-test-hackathon.devpost.com/",
-    "source": "Devpost",
-    "isOnline": false,
-    "city": "Price Center",
-    "registrationDeadline": "2026-12-30",
-    "eventDate": "Dec 30, 2026",
-    "prize": "$0",
-    "techTags": [
-      "social-good"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-gq03cq"
-  },
-  {
-    "id": "dp-113yis8",
-    "title": "CrackleHacks",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://cracklehacks.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-20",
-    "eventDate": "Dec 20 - 30, 2026",
-    "prize": "$335",
-    "techTags": [
-      "education",
-      "gaming",
-      "web"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-113yis8"
-  },
-  {
-    "id": "dp-ja7mxa",
-    "title": "Dev Winter of Creativity",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://devwoc.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-02",
-    "eventDate": "Dec 02 - 30, 2026",
-    "prize": "$0",
-    "techTags": [
-      "enterprise",
-      "low-no-code",
-      "productivity"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-ja7mxa"
-  },
-  {
     "id": "dp-ldmv8a",
     "title": "Zyrelyx Global AI Hackathon",
     "organizer": "Devpost host",
@@ -68,7 +9,7 @@
     "isOnline": true,
     "registrationDeadline": "2026-12-01",
     "eventDate": "Dec 01 - 31, 2026",
-    "prize": "$15,000",
+    "prize": "$14,375",
     "techTags": [
       "machine-learning-ai",
       "open-ended",
@@ -97,6 +38,26 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-dopatq"
+  },
+  {
+    "id": "dp-ja7mxa",
+    "title": "Dev Winter of Creativity",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://devwoc.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-02",
+    "eventDate": "Dec 02 - 31, 2026",
+    "prize": "$0",
+    "techTags": [
+      "enterprise",
+      "low-no-code",
+      "productivity"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-ja7mxa"
   },
   {
     "id": "dp-1nnrksa",
@@ -135,6 +96,25 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-1rknls6"
+  },
+  {
+    "id": "dp-1hyajfe",
+    "title": "evensonarisnord",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://evensonarisnord.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-12-31",
+    "eventDate": "Dec 31, 2026",
+    "prize": "$150",
+    "techTags": [
+      "communication",
+      "databases"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1hyajfe"
   },
   {
     "id": "dp-bvdyvl",
@@ -195,6 +175,26 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-1ercr6i"
+  },
+  {
+    "id": "dp-113yis8",
+    "title": "CrackleHacks",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://cracklehacks.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-01-03",
+    "eventDate": "Dec 20, 2026 - Jan 03, 2027",
+    "prize": "$335",
+    "techTags": [
+      "education",
+      "gaming",
+      "web"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-113yis8"
   },
   {
     "id": "dp-6d9zyy",

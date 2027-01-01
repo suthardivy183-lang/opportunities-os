@@ -1,122 +1,5 @@
 [
   {
-    "id": "dp-ldmv8a",
-    "title": "Zyrelyx Global AI Hackathon",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-01",
-    "eventDate": "Dec 01 - 31, 2026",
-    "prize": "$14,375",
-    "techTags": [
-      "machine-learning-ai",
-      "open-ended",
-      "web"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-ldmv8a"
-  },
-  {
-    "id": "dp-dopatq",
-    "title": "Global Open source competition (Elite Coders Winter of Code)",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://ecwoc.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-31",
-    "eventDate": "Nov 29 - Dec 31, 2026",
-    "prize": "$0",
-    "techTags": [
-      "beginner-friendly",
-      "low-no-code",
-      "open-ended"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-dopatq"
-  },
-  {
-    "id": "dp-ja7mxa",
-    "title": "Dev Winter of Creativity",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://devwoc.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-02",
-    "eventDate": "Dec 02 - 31, 2026",
-    "prize": "$0",
-    "techTags": [
-      "enterprise",
-      "low-no-code",
-      "productivity"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-ja7mxa"
-  },
-  {
-    "id": "dp-1nnrksa",
-    "title": "CSAI RESEARCH | WINTER 26",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://csai-research-winter-26.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-08",
-    "eventDate": "Dec 08 - 31, 2026",
-    "prize": "$1,000",
-    "techTags": [
-      "machine-learning-ai"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1nnrksa"
-  },
-  {
-    "id": "dp-1rknls6",
-    "title": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://305codefestdec2026.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-01",
-    "eventDate": "Dec 01 - 31, 2026",
-    "prize": "$0",
-    "techTags": [
-      "beginner-friendly",
-      "cybersecurity",
-      "education"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1rknls6"
-  },
-  {
-    "id": "dp-1hyajfe",
-    "title": "evensonarisnord",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://evensonarisnord.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-12-31",
-    "eventDate": "Dec 31, 2026",
-    "prize": "$150",
-    "techTags": [
-      "communication",
-      "databases"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1hyajfe"
-  },
-  {
     "id": "dp-bvdyvl",
     "title": "InnovArt 2027: Art and Technology Hack Day",
     "organizer": "Devpost host",
@@ -137,6 +20,26 @@
     "rawHash": "dp-bvdyvl"
   },
   {
+    "id": "dp-ja7mxa",
+    "title": "Dev Winter of Creativity",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://devwoc.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-01-02",
+    "eventDate": "Dec 02, 2026 - Jan 02, 2027",
+    "prize": "$0",
+    "techTags": [
+      "enterprise",
+      "low-no-code",
+      "productivity"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-ja7mxa"
+  },
+  {
     "id": "dp-nfori2",
     "title": "HackTheCure",
     "organizer": "Devpost host",
@@ -155,26 +58,6 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-nfori2"
-  },
-  {
-    "id": "dp-1ercr6i",
-    "title": "UEC BuildFest",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://uec-buildfest.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-01-03",
-    "eventDate": "Dec 27, 2026 - Jan 03, 2027",
-    "prize": "₹ 0",
-    "techTags": [
-      "blockchain",
-      "cybersecurity",
-      "machine-learning-ai"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-1ercr6i"
   },
   {
     "id": "dp-113yis8",
@@ -275,6 +158,26 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-tjmw8t"
+  },
+  {
+    "id": "dp-15k0v8y",
+    "title": "New years goal hackothon",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://thanksgiving-code.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2027-01-01",
+    "eventDate": "Jan 01 - 07, 2027",
+    "prize": "$0",
+    "techTags": [
+      "education",
+      "productivity",
+      "social-good"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-15k0v8y"
   },
   {
     "id": "dp-51xk1g",
@@ -415,6 +318,26 @@
     "rawHash": "dp-1d12pdm"
   },
   {
+    "id": "dp-1s3909t",
+    "title": "Steel City Codes Healthcare Hackathon",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://scc-healthcare-hackathon.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2027-01-01",
+    "eventDate": "Jan 01 - 15, 2027",
+    "prize": "$680",
+    "techTags": [
+      "beginner-friendly",
+      "health",
+      "machine-learning-ai"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1s3909t"
+  },
+  {
     "id": "dp-1gp7yd6",
     "title": "Syntax Hacks 2026",
     "organizer": "Devpost host",
@@ -471,6 +394,26 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-155gh24"
+  },
+  {
+    "id": "dp-1ercr6i",
+    "title": "UEC BuildFest",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://uec-buildfest.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-01-20",
+    "eventDate": "Dec 27, 2026 - Jan 20, 2027",
+    "prize": "₹ 0",
+    "techTags": [
+      "blockchain",
+      "cybersecurity",
+      "machine-learning-ai"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1ercr6i"
   },
   {
     "id": "dp-crnm3w",
@@ -531,5 +474,65 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-1k640xx"
+  },
+  {
+    "id": "dp-1btbua8",
+    "title": "Twilio Voice AI Hackathon",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://twilio.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-01-25",
+    "eventDate": "Dec 01, 2026 - Jan 25, 2027",
+    "prize": "$30,000",
+    "techTags": [
+      "machine-learning-ai",
+      "communication",
+      "voice-skills"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-1btbua8"
+  },
+  {
+    "id": "dp-87au0q",
+    "title": "HACKRISE'26 ",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://hackrise-26.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-01-31",
+    "eventDate": "Nov 29, 2026 - Jan 31, 2027",
+    "prize": "₹ 1,000",
+    "techTags": [
+      "devops",
+      "machine-learning-ai",
+      "web"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-87au0q"
+  },
+  {
+    "id": "dp-173we5f",
+    "title": "HackOut! 2027",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://hackout-branchout.devpost.com/",
+    "source": "Devpost",
+    "isOnline": true,
+    "registrationDeadline": "2026-02-01",
+    "eventDate": "Nov 03, 2026 - Feb 01, 2027",
+    "prize": "$3,000",
+    "techTags": [
+      "quantum",
+      "beginner-friendly",
+      "social-good"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-173we5f"
   }
 ]

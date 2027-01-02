@@ -120,6 +120,27 @@
     "rawHash": "dp-a4k0qs"
   },
   {
+    "id": "dp-7tfj2g",
+    "title": "Interlake Programming Club 2026 Winter Hackathon",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://ipc-26-winter-hackathon.devpost.com/",
+    "source": "Devpost",
+    "isOnline": false,
+    "city": "Interlake High School",
+    "registrationDeadline": "2027-01-02",
+    "eventDate": "Jan 02 - 04, 2027",
+    "prize": "$0",
+    "techTags": [
+      "beginner-friendly",
+      "cybersecurity",
+      "social-good"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-7tfj2g"
+  },
+  {
     "id": "dp-1t5ytl6",
     "title": "AQX Sports Analytics Data Bowl 5.0",
     "organizer": "Devpost host",
@@ -178,6 +199,27 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-15k0v8y"
+  },
+  {
+    "id": "dp-443nv4",
+    "title": "Interloop AI Hackathon",
+    "organizer": "Devpost host",
+    "category": "hackathon",
+    "url": "https://interloop-ai-hackathon.devpost.com/",
+    "source": "Devpost",
+    "isOnline": false,
+    "city": "Gurugram, Delhi NCR (Exact Venue TBA)",
+    "registrationDeadline": "2027-01-01",
+    "eventDate": "Jan 01 - 07, 2027",
+    "prize": "₹ 65,000",
+    "techTags": [
+      "cybersecurity",
+      "e-commerce-retail",
+      "machine-learning-ai"
+    ],
+    "status": "open",
+    "confidence": "verify",
+    "rawHash": "dp-443nv4"
   },
   {
     "id": "dp-51xk1g",
@@ -494,45 +536,5 @@
     "status": "open",
     "confidence": "verify",
     "rawHash": "dp-1btbua8"
-  },
-  {
-    "id": "dp-87au0q",
-    "title": "HACKRISE'26 ",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://hackrise-26.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-01-31",
-    "eventDate": "Nov 29, 2026 - Jan 31, 2027",
-    "prize": "₹ 1,000",
-    "techTags": [
-      "devops",
-      "machine-learning-ai",
-      "web"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-87au0q"
-  },
-  {
-    "id": "dp-173we5f",
-    "title": "HackOut! 2027",
-    "organizer": "Devpost host",
-    "category": "hackathon",
-    "url": "https://hackout-branchout.devpost.com/",
-    "source": "Devpost",
-    "isOnline": true,
-    "registrationDeadline": "2026-02-01",
-    "eventDate": "Nov 03, 2026 - Feb 01, 2027",
-    "prize": "$3,000",
-    "techTags": [
-      "quantum",
-      "beginner-friendly",
-      "social-good"
-    ],
-    "status": "open",
-    "confidence": "verify",
-    "rawHash": "dp-173we5f"
   }
 ]
